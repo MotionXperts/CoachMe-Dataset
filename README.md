@@ -4,7 +4,7 @@ This dataset pairs 3D skeleton sequences of learners with the instructions a coa
 
 | Folder | Sport | Recorded | Learners | Clips (train / test) | Coach sentences per clip |
 |---|---|---|---|---|---|
-| `figure_skating/` | Figure skating jumps | not recorded | 1 | 287 / 64 | 1 |
+| `figure_skating/` | Figure skating jumps | unknown | 1 | 287 / 64 | 1 |
 | `boxing_v1_2023/` | Boxing, jab and cross | July 2023 | 10 | 163 / 41 | 3 |
 | `boxing_v2_2025/` | Boxing, six punch types | 18 March 2025 | 1 | 112 / 28 (plus 4 unlabeled) | 1 |
 
@@ -12,11 +12,15 @@ The first two parts are the data used in the CoachMe paper (ACL 2025). The same 
 
 No videos are included. Only skeletons and text.
 
+There is no separate validation set in any part. If you need one, hold out part of the training set.
+
+Version: 1.0 (December 2026).
+
 For figure skating, the HybrIK outputs the skeletons were taken from (SMPL parameters and camera parameters) are in `hybrik_raw/`; see `hybrik_raw/README_SMPL_CAM.md`. The two boxing parts have no such parameters (see below).
 
 ## Which files need PyTorch
 
-The `.pkl` files in `figure_skating/` and `boxing_v1_2023/` store the skeletons as `torch.Tensor`, so `pickle.load` needs PyTorch installed. They were kept unchanged on purpose. Everything in `boxing_v2_2025/` is NumPy (`.npz`) or JSON and needs no PyTorch. The `.json` files in all folders hold the text only and can be read with any JSON reader.
+The `.pkl` files in `figure_skating/` and `boxing_v1_2023/` store the skeletons as `torch.Tensor`, so `pickle.load` needs PyTorch installed (`pip install torch`; tested with PyTorch 2.5.1, and any recent version should work). They were kept unchanged on purpose. Everything in `boxing_v2_2025/` is NumPy (`.npz`) or JSON and needs no PyTorch. The `.json` files in all folders hold the text only and can be read with any JSON reader.
 
 `tools/load_example.py` reads all three parts, checks that they are consistent, and can draw a stick figure:
 
@@ -38,7 +42,9 @@ Figure skating and boxing 2023: estimated from video with HybrIK. Boxing 2025: o
 18 left_elbow  19 right_elbow  20 left_wrist  21 right_wrist
 ```
 
-The pelvis is at the origin in every frame, so the skeletons carry no global translation. For figure skating, the pelvis position in the camera frame is `transl` (meters) in `hybrik_raw/`. The axes follow HybrIK's camera frame for the view the skeleton came from: x points to the image right, y points down (the head has a smaller y than the feet), z points away from the camera. The scale is HybrIK's output scale and was not converted to meters: head to foot is about 0.6 units.
+The pelvis is at the origin in every frame, so the skeletons carry no global translation. For figure skating, the pelvis position in the camera frame is `transl` (meters) in `hybrik_raw/`. The axes follow HybrIK's camera frame for the view the skeleton came from: x points to the image right, y points down (the head has a smaller y than the feet), z points away from the camera. The scale is HybrIK's output scale and was not converted to meters: head to foot is about 0.5 to 0.6 units in all three parts.
+
+Data types: the figure-skating clips and standards are float64; both boxing parts are float32.
 
 Frame rates: figure skating is 30 fps, both boxing parts are 60 fps. The 2025 videos measure 59.9 fps; use 60 unless you need sub-percent timing. The 2025 standard motions are 24 fps (see below). The frame rate of the standards of the two paper sets was not recorded.
 
@@ -54,7 +60,7 @@ Each part has one standard (reference) motion per motion type. CoachMe compares 
 - `boxing_v1_2023/standard.pkl`: 2 entries, `Jab` and `Cross`, matched the same way.
 - `boxing_v2_2025/standard.npz`: 6 arrays `std_1` to `std_6`, one per punch type (`std_1` Jab, `std_2` Cross, `std_3` Lead Hook, `std_4` Rear Hook, `std_5` Lead Uppercut, `std_6` Rear Uppercut). Each clip's `standard` field in `annotations.json` names its array. `standard.json` lists the same mapping.
 
-Sources of the four figure skating standards (provided by the authors in December 2026; for the other standards no source was recorded):
+Sources of the four figure skating standards (identified by the dataset authors in December 2026; for the other standards no source was recorded):
 
 | `video_name` | Jump actually performed | Source |
 |---|---|---|
@@ -89,6 +95,8 @@ Split: by video, about 4:1. All intervals of one video are on the same side. Tra
 Differences from the paper: Table 1 of the paper lists 449 training clips for "FS (GT clips)", and Appendix A.1 mentions 292 training videos. The files have 287 training clips from 177 videos. The test numbers (64 clips, 40 videos) and the 177 training videos match the paper. The files are what the released models were trained on; please count from the files.
 
 The coach wrote the sentences in English, and they contain typos kept as written, for example "Aira" for "air" and "Alex" for "Axel". In a few GPT-4o rewrites "Aira" was taken as a name ("Aira, your ankles ..."). These are not names of people.
+
+The coach's sentence for `485956853852012791_0` (train) is a remark about the video rather than coaching ("Sorry, this video have some problems, She do lutz jump but in the Up side way."), and its GPT-4o rewrites follow it ("Apologies, there are some issues with the video ..."). It is kept as in the paper's data; you may want to exclude it. Clip `485956970453663973_0` (train) has four `augmented_labels` instead of five.
 
 ## boxing_v1_2023/
 
@@ -128,11 +136,11 @@ Files:
 
 Annotations: the coach gave one sentence per take, in Chinese. The English `labels` are GPT-4o translations, and `augmented_labels` are five GPT-4o rewrites of the English sentence. All four clips of a take share the same sentence. A few translations are loose; when in doubt, use `annotations_zh.json`. For example, 6-5 "身體直，出拳動作過大" says the body is too upright, while the English reads "Keep your body upright".
 
-Split: by take, so the four camera views of one punch are always on the same side. In each punch type about one take in five went to test (two for Jab, one for the others), chosen at random with seed 0 among takes that have a Chinese source sentence. Train has 28 takes (112 clips), test has 7 takes (28 clips). The internal split used before this release was by clip and put different views of the same punch on both sides, so it should not be used.
+Split: by take, so the four camera views of one punch are always on the same side. In each punch type about one take in five went to test (two for Jab, one for the others), chosen at random with seed 0 among takes that have a Chinese source sentence. Train has 28 takes (112 clips), test has 7 takes (28 clips).
 
 Known gaps:
 
-- Take 2-6 (Cross) has no coach sentence. An internal version filled it with the three sentences of `boxing_v1_2023` clip `2_back_6`, a different learner. That was a naming mix-up, so here its labels are empty and its four clips are listed under `unlabeled` in `split.json`.
+- Take 2-6 (Cross) has no coach sentence. Its labels are empty and its four clips are listed under `unlabeled` in `split.json`.
 - Take 3-2 has an English sentence but no Chinese source, and where the English came from is not recorded. It is kept, in train, with a note in `annotations.json`.
 - Only the 22 joint coordinates were kept; no SMPL or camera parameters.
 
@@ -158,6 +166,8 @@ For figure skating: the SMPL and camera parameters of the HybrIK run that produc
 
 The dataset is released under the Creative Commons Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0): https://creativecommons.org/licenses/by-nc/4.0/. You may share and adapt it for non-commercial purposes if you give credit (please cite the paper below) and say if you changed anything. Commercial use is not allowed. The full text is in `LICENSE`. This license is different from the Apache 2.0 license of the code repository `MotionXperts/MotionExpert`.
 
+Copyright (c) 2025-2026 the CoachMe authors (MotionXperts), the licensor of this dataset.
+
 Third-party material, which the license above does not cover:
 
 - The standard motions of figure skating were estimated from videos made by other people. Their sources are listed under "Standard motions". Two of the four are private videos without a public link.
@@ -170,7 +180,7 @@ Third-party material, which the license above does not cover:
 @inproceedings{yeh-etal-2025-coachme,
     title = "{C}oach{M}e: Decoding Sport Elements with a Reference-Based Coaching Instruction Generation Model",
     author = "Yeh, Wei-Hsin  and Su, Yu-An  and Chen, Chih-Ning  and Lin, Yi-Hsueh  and
-      Ku, Calvin  and Chiu, Wenhsin  and Hu, Min-Chun  and Ku, Lun-Wei",
+      Ku, Calvin  and Chiu, Wen-Hsin  and Hu, Min-Chun  and Ku, Lun-Wei",
     booktitle = "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
     month = jul,
     year = "2025",
@@ -182,3 +192,7 @@ Third-party material, which the license above does not cover:
 ```
 
 Project page: https://motionxperts.github.io/
+
+## Contact
+
+For questions or problems with the data, please open an issue at https://github.com/MotionXperts/CoachMe-Dataset/issues.

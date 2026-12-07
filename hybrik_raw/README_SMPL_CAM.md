@@ -1,91 +1,91 @@
-# CoachMe 資料集：花式滑冰的 HybrIK 原始輸出（SMPL 參數與相機參數）
+# CoachMe Dataset: raw HybrIK output for figure skating (SMPL and camera parameters)
 
-這份是 CoachMe 資料集的補充檔（草稿，尚未發布）。釋出版花式滑冰骨架（每影格 22 個 SMPL 關節、66 個數字）是從 HybrIK 的輸出取出來的。這裡放同一次 HybrIK 輸出裡的 SMPL 參數與相機參數，讓使用者可以自己還原姿態、重新投影到影像上，或換用別的 SMPL 工具。
+The released figure-skating skeletons (22 SMPL joints per frame, 66 numbers) were taken from the output of HybrIK. This folder holds the SMPL parameters and camera parameters from the same HybrIK run, so that you can recover the full pose, project it back onto the image, or use your own SMPL tools.
 
-這次只釋出花式滑冰。兩個拳擊部分沒有附參數，見「拳擊部分」一節。
+Only figure skating is covered. The two boxing parts come without parameters (see "Boxing parts" below).
 
-## 覆蓋範圍（花式滑冰）
+## Coverage (figure skating)
 
-| 內容 | 數量 | 與釋出骨架的差異 |
+| Content | Count | Difference from the released skeletons |
 |---|---|---|
-| train 與 test 片段 | 351 個片段，來自 217 支影片 | 逐位元相同（最大差 0.0） |
-| 標準動作（Single_Axel、Double_Axel、Loop、Lutz） | 4 | 逐位元相同 |
+| Train and test clips | 351 clips from 217 videos | bit-identical (max difference 0.0) |
+| Standard motions (Single_Axel, Double_Axel, Loop, Lutz) | 4 | bit-identical |
 
-## 檔案
+## Files
 
 ```
 README_SMPL_CAM.md
 figure_skating/
-  hybrik_raw_train_1.npz    train 影片的前一半（約 32 MB）
-  hybrik_raw_train_2.npz    train 影片的後一半（約 24 MB）
-  hybrik_raw_test.npz       test 影片（約 13 MB）
-  standard_hybrik_raw.npz   4 個標準動作（約 0.6 MB）
-  index.json                片段到來源影片、檔案與影格範圍的對照，以及驗證誤差
+  hybrik_raw_train_1.npz    first half of the training videos (about 32 MB)
+  hybrik_raw_train_2.npz    second half of the training videos (about 24 MB)
+  hybrik_raw_test.npz       test videos (about 13 MB)
+  standard_hybrik_raw.npz   the 4 standard motions (about 0.6 MB)
+  index.json                maps each clip to its source video, file and frame range, with verification errors
 ```
 
-train 分成兩個檔只是為了讓每個檔都小於 50 MB，沒有其他意義。影片按編號排序後對半分，同一支影片的所有片段在同一個檔裡。
+The training set is split into two files only to keep each file under 50 MB. Videos were sorted by id and cut in half; all clips of one video are in the same file.
 
-`.npz` 裡的鍵是 `<來源鍵>__<欄位>`，例如 `468401272673533989__betas`。來源鍵在片段檔裡是影片編號，在標準動作檔裡是標準動作名稱（`Lutz` 等）。同一支影片切出多個片段時，這些片段共用同一份參數，所以參數是按影片存的（217 份），不是按片段存的（351 份）。
+Keys in the `.npz` files are `<source key>__<field>`, for example `468401272673533989__betas`. The source key is the video id in the clip files and the standard name (`Lutz` and so on) in the standards file. When one video gives several clips, the clips share one set of parameters, so parameters are stored per video (217) rather than per clip (351).
 
-`index.json` 的 `clips` 依釋出檔的順序（先 train 再 test）每個片段一筆，`standards` 列 4 個標準動作。欄位：
+`index.json` has `clips`, one entry per clip in the order of the released files (train, then test), and `standards`, one entry per standard motion. Fields:
 
-- `clip`：釋出檔裡的 `video_name`
-- `split`：`train`、`test`，標準動作是 `standard`
-- `source_key`：在 npz 裡的來源鍵
-- `file`：這個來源鍵存在哪個 npz 檔
-- `frame_start`、`frame_end`：這個片段對應來源影格的範圍，起點含、終點不含。所有片段都是整支來源（0 到 T），釋出的骨架沒有再切過
-- `num_frames`：T
-- `max_err_stored_joints`、`mean_err_stored_joints`：釋出骨架與來源 `joints24` 前 22 個關節的最大與平均絕對差
-- `max_err_smpl_recompute`、`mean_err_smpl_recompute`：釋出骨架與「用 SMPL 從旋轉矩陣和 betas 重算」的最大與平均絕對差
-- `has_params`：這個片段有沒有參數（花式滑冰全部是 true）
+- `clip`: the `video_name` in the released files
+- `split`: `train`, `test`, or `standard`
+- `source_key`: the source key in the npz file
+- `file`: the npz file that holds this source key
+- `frame_start`, `frame_end`: the source frame range of the clip, start-inclusive and end-exclusive. Every clip covers its whole source video (0 to T); the released skeletons were not cut further.
+- `num_frames`: T
+- `max_err_stored_joints`, `mean_err_stored_joints`: max and mean absolute difference between the released skeleton and the first 22 joints of `joints24`
+- `max_err_smpl_recompute`, `mean_err_smpl_recompute`: max and mean absolute difference between the released skeleton and the joints recomputed with SMPL from the rotation matrices and betas
+- `has_params`: whether the clip has parameters (true for all figure-skating clips)
 
-## 欄位
+## Fields
 
-每個欄位的第一維都是影格數 T，與釋出骨架的 T 相同。全部是 float32，`image_hw` 是 int32。
+The first dimension of every field is the number of frames T, equal to T of the released skeleton. All fields are float32 except `image_hw`, which is int32.
 
-| 欄位 | 形狀 | 意思 |
+| Field | Shape | Meaning |
 |---|---|---|
-| `pose_rotmat` | (T, 24, 3, 3) | SMPL 24 個關節的旋轉矩陣。第 0 個是骨盆（全域朝向，相對相機），其餘是相對父關節的旋轉。HybrIK 輸出的 `pred_thetas` |
-| `pose_axis_angle` | (T, 24, 3) | 同一組旋轉轉成旋轉向量（軸角），方便餵給一般的 SMPL 程式。這是從 `pose_rotmat` 算出來的，不是 HybrIK 直接存的 |
-| `betas` | (T, 10) | SMPL 體型參數（中性體型），每影格各估一次，沒有跨影格平均 |
-| `phi` | (T, 23, 2) | HybrIK 預測的各關節扭轉角（cos、sin），逆運動學用，一般用不到 |
-| `joints24` | (T, 24, 3) | HybrIK 輸出的 SMPL 24 關節（`pred_xyz_24_struct`）。釋出骨架就是它的前 22 個。骨盆在原點 |
-| `joints29` | (T, 29, 3) | 神經網路預測的 29 個關節（24 個 SMPL 加 5 個末端），骨盆在原點，單位同 `joints24` |
-| `uvd29` | (T, 29, 3) | 29 個關節在裁切框裡的 2D 位置加深度（網路的直接輸出）。u、v 是以裁切框寬度為單位、框中心為原點的座標，d 是深度 |
-| `scores29` | (T, 29) | 29 個關節的信心分數 |
-| `cam_scale` | (T,) | HybrIK 預測的相機縮放（弱透視尺度），輸出檔裡的 `pred_camera` |
-| `transl` | (T, 3) | 骨盆在相機座標系的位置，單位公尺 |
-| `cam_root` | (T, 3) | 輸出檔裡的 `pred_cam_root`。在所有花式滑冰檔案裡與 `transl` 完全相同 |
-| `transl_camsys` | (T, 3) | `transl × 256 ÷ bbox 寬度`，HybrIK 示範程式附帶存的，換算到裁切框座標系，一般用不到 |
-| `bbox_xyxy` | (T, 4) | HybrIK 實際拿去推論的裁切框，影像像素座標 `[x1, y1, x2, y2]`。這是偵測框依 HybrIK 的長寬比與放大倍率擴大後的方框（寬高相等），不是偵測器直接給的框 |
-| `image_hw` | (T, 2) | 影像高與寬（像素） |
+| `pose_rotmat` | (T, 24, 3, 3) | Rotation matrices of the 24 SMPL joints. Joint 0 is the pelvis (global orientation relative to the camera); the others are relative to their parent joint. This is HybrIK's `pred_thetas`. |
+| `pose_axis_angle` | (T, 24, 3) | The same rotations as axis-angle vectors, for SMPL code that expects them. Computed from `pose_rotmat`, not stored by HybrIK. |
+| `betas` | (T, 10) | SMPL shape parameters (neutral body model), estimated per frame and not averaged over frames. |
+| `phi` | (T, 23, 2) | HybrIK's predicted twist angle per joint (cos, sin), used by its inverse kinematics. Rarely needed. |
+| `joints24` | (T, 24, 3) | The 24 SMPL joints from HybrIK (`pred_xyz_24_struct`). The released skeleton is its first 22 joints. Pelvis at the origin. |
+| `joints29` | (T, 29, 3) | The 29 joints predicted by the network (24 SMPL joints plus 5 extremities). Pelvis at the origin, same unit as `joints24`. |
+| `uvd29` | (T, 29, 3) | The 29 joints as 2D position in the crop plus depth (direct network output). u and v are in units of the crop width with the crop center as origin; d is depth. |
+| `scores29` | (T, 29) | Confidence of each of the 29 joints. |
+| `cam_scale` | (T,) | HybrIK's predicted weak-perspective camera scale (`pred_camera` in its output). |
+| `transl` | (T, 3) | Pelvis position in the camera frame, in meters. |
+| `cam_root` | (T, 3) | `pred_cam_root` in HybrIK's output. Identical to `transl` in every figure-skating file. |
+| `transl_camsys` | (T, 3) | `transl × 256 / bbox width`, saved by the HybrIK demo script; `transl` expressed in the crop frame. Rarely needed. |
+| `bbox_xyxy` | (T, 4) | The crop box HybrIK ran on, in image pixels `[x1, y1, x2, y2]`. This is the detection box enlarged to HybrIK's aspect ratio and scale (square), not the raw detector box. |
+| `image_hw` | (T, 2) | Image height and width in pixels. |
 
-沒有存進來的：HybrIK 的 `pred_xyz_17`（17 關節）、`img_path`（來源機器上的影格路徑）。
+Not included: HybrIK's `pred_xyz_17` (17 joints) and `img_path` (frame paths on the machine that ran it).
 
-## 座標系與單位
+## Coordinate frame and units
 
-- 座標系是 HybrIK 的相機座標系：x 朝影像右、y 朝下、z 朝前（遠離相機）。
-- `joints24`、`joints29` 的單位是「公尺除以 2.2」（HybrIK 的深度因子 2.2）。釋出骨架沿用這個尺度，所以頭到腳約 0.6，不是公尺。要換回公尺，乘以 2.2。
-- `transl`、`cam_root` 的單位是公尺。
-- 骨盆在相機座標系的絕對位置是 `joints24 × 2.2 + transl`（`transl` 要加在每個關節上）。釋出骨架把骨盆放在原點，所以沒有這項全域位置。
+- The frame is HybrIK's camera frame: x points to the image right, y points down, z points away from the camera.
+- `joints24` and `joints29` are in meters divided by 2.2 (HybrIK's depth factor). The released skeletons keep this scale, so head to foot is about 0.6, not meters. Multiply by 2.2 for meters.
+- `transl` and `cam_root` are in meters.
+- The absolute joint positions in the camera frame, in meters, are `joints24 × 2.2 + transl` (add `transl` to every joint). The released skeletons put the pelvis at the origin and therefore carry no global position.
 
-## 相機模型
+## Camera model
 
-HybrIK 用固定的針孔相機。把上面算出的相機座標系公尺座標 `(X, Y, Z)` 投影到原始影像：
+HybrIK uses a fixed pinhole camera. To project camera-frame coordinates in meters `(X, Y, Z)` onto the original image:
 
 ```
-f   = 1000 / 256 × (bbox_xyxy[2] - bbox_xyxy[0])    # 焦距，單位像素，每影格隨裁切框寬度變
-u   = f × X / Z + 影像寬 / 2
-v   = f × Y / Z + 影像高 / 2
+f = 1000 / 256 × (bbox_xyxy[2] - bbox_xyxy[0])   # focal length in pixels, changes with the crop width per frame
+u = f × X / Z + image_width / 2
+v = f × Y / Z + image_height / 2
 ```
 
-主點是影像中心。這是 HybrIK 示範程式畫網格時用的相機（焦距 1000 對應 256 像素的裁切框），不是實際相機的校正結果，手機的真實焦距與鏡頭畸變都沒有考慮。
+The principal point is the image center. This is the camera the HybrIK demo uses to draw meshes (focal length 1000 for a 256-pixel crop). It is not a calibration of the real camera: the true focal length of the phone and lens distortion are not modeled.
 
-我們用 `uvd29` 檢查這個投影：217 支影片的 24 個關節，投影位置與網路直接輸出的 2D 位置，逐影片取中位數的差，中位數是 1.6 像素（第 95 百分位 3.3 像素）。這個差來自 `joints24` 是逆運動學解出的、`uvd29` 是網路直接預測的，兩者本來就不完全一致。
+We checked this projection against `uvd29`. For the 24 joints in all 217 videos, the per-video median distance between the projected position and the network's direct 2D output has a median of 1.6 pixels (95th percentile 3.3 pixels). The gap is expected, because `joints24` is solved by inverse kinematics while `uvd29` is predicted directly by the network.
 
-## 從參數還原釋出的 22 關節骨架
+## Recovering the released 22-joint skeleton
 
-最簡單的做法，直接取存好的關節：
+The simplest way is to take the stored joints:
 
 ```python
 import json, numpy as np
@@ -94,39 +94,46 @@ clip = next(c for c in index['clips'] if c['clip'] == '468401272673533989_0')
 raw = np.load('figure_skating/' + clip['file'])
 key = clip['source_key']
 skeleton = raw[f'{key}__joints24'][:, :22].reshape(-1, 66)
-# 與 figure_skating/train.pkl 裡 video_name 為 468401272673533989_0 的 coordinates 完全相同
+# identical to `coordinates` of video_name 468401272673533989_0 in figure_skating/train.pkl
 ```
 
-要從 SMPL 參數重算，用 HybrIK 倉庫裡的 SMPL 層（`hybrik/models/layers/smpl/SMPL.py`，模型檔 `basicModel_neutral_lbs_10_207_0_v1.0.0.pkl`，來自 SMPL 官方，要自己依授權下載，不附在這裡）：
+To recompute from the SMPL parameters, use the SMPL layer from the HybrIK repository (`hybrik/models/layers/smpl/SMPL.py`) with the neutral model file `basicModel_neutral_lbs_10_207_0_v1.0.0.pkl`. The model file comes from the official SMPL site under its own license and is not included here.
 
 ```python
+import numpy as np, torch
+from hybrik.models.layers.smpl.SMPL import SMPL_layer
+
+smpl_layer = SMPL_layer('model_files/basicModel_neutral_lbs_10_207_0_v1.0.0.pkl',
+                        h36m_jregressor=np.load('model_files/J_regressor_h36m.npy'),  # shipped with HybrIK; does not affect the 24 SMPL joints
+                        dtype=torch.float32)
+
 aa = raw[f'{key}__pose_axis_angle'].reshape(-1, 72)
 out = smpl_layer(pose_axis_angle=torch.tensor(aa[:, 3:]),
                  betas=torch.tensor(raw[f'{key}__betas']),
                  global_orient=torch.tensor(aa[:, :3]),
-                 transl=None, return_verts=False)       # transl=None 時骨盆會被移到原點
-skeleton = (out.joints / 2.2)[:, :22].reshape(-1, 66)   # 取 24 個關節的前 22 個
+                 transl=None, return_verts=False)       # with transl=None the pelvis is moved to the origin
+skeleton = (out.joints / 2.2)[:, :22].reshape(-1, 66)   # first 22 of the 24 joints
 ```
 
-這就是 `max_err_smpl_recompute` 的算法。
+This is how `max_err_smpl_recompute` was computed.
 
-## 驗證結果
+## Verification
 
-誤差都是絕對差，單位同釋出骨架（頭到腳約 0.6）。
+Errors are absolute differences in the unit of the released skeletons (head to foot about 0.6).
 
-- 351 個片段與 4 個標準動作的釋出骨架，與 `joints24` 前 22 個關節逐位元相同（最大差 0.0）。
-- 用 SMPL 從旋轉矩陣與 betas 重算：350 個片段的最大差在 7e-6 以下，4 個標準動作在 2e-6 以下。
-- 一個例外：片段 `485958815259558181_0`（Lutz，train，41 影格）。用 torch 2.1.0 重算時，與存好的關節最大差 0.707（重複三次結果相同）；用 torch 2.7.1 重算則只差 1.6e-6。這個片段的旋轉向量最大角度是 3.12 弧度，接近 π，可能是旋轉矩陣轉旋轉向量的數值問題（未證實）。存好的關節本身就是釋出骨架，這個片段仍建議用 `joints24`，不要用重算結果。
+- For all 351 clips and 4 standards, the released skeleton is bit-identical to the first 22 joints of `joints24` (max difference 0.0).
+- Recomputed with SMPL from the rotation matrices and betas: 350 clips have a max difference below 7e-6, the 4 standards below 2e-6.
+- One exception: clip `485958815259558181_0` (Lutz, train, 41 frames). Recomputed with torch 2.1.0, the max difference from the stored joints is 0.707 (the same in three runs); with torch 2.7.1 it is 1.6e-6. The largest rotation angle in this clip is 3.12 rad, close to π, so the cause may be numerical issues in the rotation-matrix to axis-angle conversion (not confirmed). The stored joints are the released skeleton; for this clip use `joints24`, not a recomputation.
 
-驗證沒有涵蓋的：沒有拿渲染出來的影片與原影片對照；輸出檔裡沒有記錄用的是哪個 HybrIK 設定檔與權重（欄位內容顯示是帶相機預測的版本）；相機模型只用 `uvd29` 做了一致性檢查，沒有和真實相機比對。
+Not verified: rendered meshes were not compared with the original videos; HybrIK's output does not record which config file and weights were used (the fields show it was a version with camera prediction); the camera model was only checked for consistency with `uvd29`, not against the real camera.
 
-## 拳擊部分：這次沒有附參數
+## Boxing parts
 
-兩個拳擊部分這次沒有附參數（No parameters are included）。
+No SMPL or camera parameters are included for `boxing_v1_2023/` or `boxing_v2_2025/`.
 
-## 已知缺口（花式滑冰）
+## Known gaps (figure skating)
 
-1. 片段 `485958815259558181_0` 用 torch 2.1.0 從旋轉矩陣重算會對不上存好的關節（用 torch 2.7.1 則對得上，原因未證實，見上）；請用 `joints24`。
-2. 輸出檔沒有記錄 HybrIK 的設定檔與權重。
-3. 相機是 HybrIK 的固定針孔模型，不是實際相機的校正；沒有鏡頭畸變。
-4. 花式滑冰的片段是整支影片的骨架，教練標的錯誤區間（`gt_start_frame` 等）是這支影片影格的索引，與本檔的影格索引一致。
+1. Clip `485958815259558181_0` does not recompute correctly from the rotation matrices with torch 2.1.0 (it does with torch 2.7.1; cause not confirmed, see above). Use `joints24`.
+2. HybrIK's config file and weights were not recorded.
+3. The camera is HybrIK's fixed pinhole model, not a calibration of the real camera, and has no lens distortion.
+4. Figure-skating clips are skeletons of whole videos. The coach-marked error intervals (`gt_start_frame`, `gt_end_frame`) index frames of the video, which are the same frame indices as in this folder.
