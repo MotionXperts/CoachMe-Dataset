@@ -1,0 +1,44 @@
+[
+ {
+  "standard": "std_1",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "num_frames": 141,
+  "fps": 24
+ },
+ {
+  "standard": "std_2",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "num_frames": 123,
+  "fps": 24
+ },
+ {
+  "standard": "std_3",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "num_frames": 115,
+  "fps": 24
+ },
+ {
+  "standard": "std_4",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "num_frames": 129,
+  "fps": 24
+ },
+ {
+  "standard": "std_5",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "num_frames": 128,
+  "fps": 24
+ },
+ {
+  "standard": "std_6",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "num_frames": 124,
+  "fps": 24
+ }
+]

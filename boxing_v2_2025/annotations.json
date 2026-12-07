@@ -1,0 +1,2850 @@
+[
+ {
+  "clip": "1-1_cam1",
+  "take": "1-1",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 1,
+  "num_frames": 271,
+  "standard": "std_1",
+  "labels": [
+   "Keep your upper body balanced and don't let your weight shift forward with your punches."
+  ],
+  "augmented_labels": [
+   "Stay balanced in your upper body and avoid shifting your weight forward when throwing punches.",
+   "Maintain balance in your upper body and avoid shifting your weight forward while throwing punches.",
+   "Maintain upper body balance and avoid shifting weight forward when punching.",
+   "Maintain balance in your upper body without allowing your weight to move forward when punching.",
+   "Maintain balance in your upper body and avoid letting your weight move forward during punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-1_cam2",
+  "take": "1-1",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 2,
+  "num_frames": 387,
+  "standard": "std_1",
+  "labels": [
+   "Keep your upper body balanced and don't let your weight shift forward with your punches."
+  ],
+  "augmented_labels": [
+   "Stay balanced in your upper body and avoid shifting your weight forward when throwing punches.",
+   "Maintain balance in your upper body and avoid shifting your weight forward while throwing punches.",
+   "Maintain upper body balance and avoid shifting weight forward when punching.",
+   "Maintain balance in your upper body without allowing your weight to move forward when punching.",
+   "Maintain balance in your upper body and avoid letting your weight move forward during punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-1_cam3",
+  "take": "1-1",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 3,
+  "num_frames": 418,
+  "standard": "std_1",
+  "labels": [
+   "Keep your upper body balanced and don't let your weight shift forward with your punches."
+  ],
+  "augmented_labels": [
+   "Stay balanced in your upper body and avoid shifting your weight forward when throwing punches.",
+   "Maintain balance in your upper body and avoid shifting your weight forward while throwing punches.",
+   "Maintain upper body balance and avoid shifting weight forward when punching.",
+   "Maintain balance in your upper body without allowing your weight to move forward when punching.",
+   "Maintain balance in your upper body and avoid letting your weight move forward during punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-1_cam4",
+  "take": "1-1",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 4,
+  "num_frames": 308,
+  "standard": "std_1",
+  "labels": [
+   "Keep your upper body balanced and don't let your weight shift forward with your punches."
+  ],
+  "augmented_labels": [
+   "Stay balanced in your upper body and avoid shifting your weight forward when throwing punches.",
+   "Maintain balance in your upper body and avoid shifting your weight forward while throwing punches.",
+   "Maintain upper body balance and avoid shifting weight forward when punching.",
+   "Maintain balance in your upper body without allowing your weight to move forward when punching.",
+   "Maintain balance in your upper body and avoid letting your weight move forward during punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-2_cam1",
+  "take": "1-2",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 1,
+  "num_frames": 434,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is too upright; you need to slightly round your shoulders and hunch your back a bit."
+  ],
+  "augmented_labels": [
+   "Your upper body is too straight; try rounding your shoulders and bending your back slightly.",
+   "Your upper body is too upright; slightly round your shoulders and hunch your back a bit.",
+   "Round your shoulders and hunch your back slightly, as your upper body is too upright.",
+   "The upper body posture can be adjusted by gently rounding the shoulders and slightly hunching the back.",
+   "Your upper body position is a bit too straight; consider rounding your shoulders and hunching your back slightly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-2_cam2",
+  "take": "1-2",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 2,
+  "num_frames": 347,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is too upright; you need to slightly round your shoulders and hunch your back a bit."
+  ],
+  "augmented_labels": [
+   "Your upper body is too straight; try rounding your shoulders and bending your back slightly.",
+   "Your upper body is too upright; slightly round your shoulders and hunch your back a bit.",
+   "Round your shoulders and hunch your back slightly, as your upper body is too upright.",
+   "The upper body posture can be adjusted by gently rounding the shoulders and slightly hunching the back.",
+   "Your upper body position is a bit too straight; consider rounding your shoulders and hunching your back slightly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-2_cam3",
+  "take": "1-2",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 3,
+  "num_frames": 235,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is too upright; you need to slightly round your shoulders and hunch your back a bit."
+  ],
+  "augmented_labels": [
+   "Your upper body is too straight; try rounding your shoulders and bending your back slightly.",
+   "Your upper body is too upright; slightly round your shoulders and hunch your back a bit.",
+   "Round your shoulders and hunch your back slightly, as your upper body is too upright.",
+   "The upper body posture can be adjusted by gently rounding the shoulders and slightly hunching the back.",
+   "Your upper body position is a bit too straight; consider rounding your shoulders and hunching your back slightly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-2_cam4",
+  "take": "1-2",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 4,
+  "num_frames": 283,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is too upright; you need to slightly round your shoulders and hunch your back a bit."
+  ],
+  "augmented_labels": [
+   "Your upper body is too straight; try rounding your shoulders and bending your back slightly.",
+   "Your upper body is too upright; slightly round your shoulders and hunch your back a bit.",
+   "Round your shoulders and hunch your back slightly, as your upper body is too upright.",
+   "The upper body posture can be adjusted by gently rounding the shoulders and slightly hunching the back.",
+   "Your upper body position is a bit too straight; consider rounding your shoulders and hunching your back slightly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-3_cam1",
+  "take": "1-3",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 1,
+  "num_frames": 259,
+  "standard": "std_1",
+  "labels": [
+   "Don't shrug your shoulders, tuck your chin in, your body is a bit too stiff, loosen up a little."
+  ],
+  "augmented_labels": [
+   "Avoid shrugging your shoulders, keep your chin tucked in, relax your body, and loosen up a bit.",
+   "Avoid shrugging your shoulders, tuck your chin, and relax your body to reduce stiffness.",
+   "Avoid shrugging your shoulders, tuck your chin in, and relax your body a bit.",
+   "Try not to shrug your shoulders, gently tuck your chin, and relax your body to avoid stiffness.",
+   "Avoid shrugging your shoulders, tuck your chin in, and try to relax your body as it seems a bit too stiff."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-3_cam2",
+  "take": "1-3",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 2,
+  "num_frames": 284,
+  "standard": "std_1",
+  "labels": [
+   "Don't shrug your shoulders, tuck your chin in, your body is a bit too stiff, loosen up a little."
+  ],
+  "augmented_labels": [
+   "Avoid shrugging your shoulders, keep your chin tucked in, relax your body, and loosen up a bit.",
+   "Avoid shrugging your shoulders, tuck your chin, and relax your body to reduce stiffness.",
+   "Avoid shrugging your shoulders, tuck your chin in, and relax your body a bit.",
+   "Try not to shrug your shoulders, gently tuck your chin, and relax your body to avoid stiffness.",
+   "Avoid shrugging your shoulders, tuck your chin in, and try to relax your body as it seems a bit too stiff."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-3_cam3",
+  "take": "1-3",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 3,
+  "num_frames": 213,
+  "standard": "std_1",
+  "labels": [
+   "Don't shrug your shoulders, tuck your chin in, your body is a bit too stiff, loosen up a little."
+  ],
+  "augmented_labels": [
+   "Avoid shrugging your shoulders, keep your chin tucked in, relax your body, and loosen up a bit.",
+   "Avoid shrugging your shoulders, tuck your chin, and relax your body to reduce stiffness.",
+   "Avoid shrugging your shoulders, tuck your chin in, and relax your body a bit.",
+   "Try not to shrug your shoulders, gently tuck your chin, and relax your body to avoid stiffness.",
+   "Avoid shrugging your shoulders, tuck your chin in, and try to relax your body as it seems a bit too stiff."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-3_cam4",
+  "take": "1-3",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 4,
+  "num_frames": 266,
+  "standard": "std_1",
+  "labels": [
+   "Don't shrug your shoulders, tuck your chin in, your body is a bit too stiff, loosen up a little."
+  ],
+  "augmented_labels": [
+   "Avoid shrugging your shoulders, keep your chin tucked in, relax your body, and loosen up a bit.",
+   "Avoid shrugging your shoulders, tuck your chin, and relax your body to reduce stiffness.",
+   "Avoid shrugging your shoulders, tuck your chin in, and relax your body a bit.",
+   "Try not to shrug your shoulders, gently tuck your chin, and relax your body to avoid stiffness.",
+   "Avoid shrugging your shoulders, tuck your chin in, and try to relax your body as it seems a bit too stiff."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-4_cam1",
+  "take": "1-4",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 1,
+  "num_frames": 290,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is too tense, and you're only using the strength of your arms. You're not engaging your body for power."
+  ],
+  "augmented_labels": [
+   "You're holding too much tension in your upper body and relying only on your arm strength. Your body isn't involved in generating power.",
+   "Your upper body is excessively tense, relying solely on arm strength, without utilizing your body for power.",
+   "Your upper body is too rigid, using just your arms' strength without engaging your body for power.",
+   "Your upper body seems quite tense, and it looks like you're relying solely on the strength of your arms without involving your whole body for power.",
+   "It seems like your upper body is a bit tense and you're relying solely on arm strength, without fully utilizing your body for generating power."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-4_cam2",
+  "take": "1-4",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 2,
+  "num_frames": 252,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is too tense, and you're only using the strength of your arms. You're not engaging your body for power."
+  ],
+  "augmented_labels": [
+   "You're holding too much tension in your upper body and relying only on your arm strength. Your body isn't involved in generating power.",
+   "Your upper body is excessively tense, relying solely on arm strength, without utilizing your body for power.",
+   "Your upper body is too rigid, using just your arms' strength without engaging your body for power.",
+   "Your upper body seems quite tense, and it looks like you're relying solely on the strength of your arms without involving your whole body for power.",
+   "It seems like your upper body is a bit tense and you're relying solely on arm strength, without fully utilizing your body for generating power."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-4_cam3",
+  "take": "1-4",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 3,
+  "num_frames": 261,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is too tense, and you're only using the strength of your arms. You're not engaging your body for power."
+  ],
+  "augmented_labels": [
+   "You're holding too much tension in your upper body and relying only on your arm strength. Your body isn't involved in generating power.",
+   "Your upper body is excessively tense, relying solely on arm strength, without utilizing your body for power.",
+   "Your upper body is too rigid, using just your arms' strength without engaging your body for power.",
+   "Your upper body seems quite tense, and it looks like you're relying solely on the strength of your arms without involving your whole body for power.",
+   "It seems like your upper body is a bit tense and you're relying solely on arm strength, without fully utilizing your body for generating power."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-4_cam4",
+  "take": "1-4",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 4,
+  "num_frames": 276,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is too tense, and you're only using the strength of your arms. You're not engaging your body for power."
+  ],
+  "augmented_labels": [
+   "You're holding too much tension in your upper body and relying only on your arm strength. Your body isn't involved in generating power.",
+   "Your upper body is excessively tense, relying solely on arm strength, without utilizing your body for power.",
+   "Your upper body is too rigid, using just your arms' strength without engaging your body for power.",
+   "Your upper body seems quite tense, and it looks like you're relying solely on the strength of your arms without involving your whole body for power.",
+   "It seems like your upper body is a bit tense and you're relying solely on arm strength, without fully utilizing your body for generating power."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-5_cam1",
+  "take": "1-5",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 1,
+  "num_frames": 292,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is leaning too far forward. When you throw a punch, don't raise your shoulders; relax a bit."
+  ],
+  "augmented_labels": [
+   "Your upper body is leaning too far forward. While punching, keep your shoulders down and stay relaxed.",
+   "You are leaning your upper body too far forward. When punching, avoid raising your shoulders; try to stay relaxed.",
+   "Avoid excessive forward lean in your upper body, relax your shoulders when punching.",
+   "It's noticeable that your upper body leans too far forward. While throwing a punch, try to keep your shoulders relaxed and avoid raising them.",
+   "Try adjusting your upper body to avoid leaning too far forward. When delivering a punch, keep your shoulders relaxed instead of raising them."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-5_cam2",
+  "take": "1-5",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 2,
+  "num_frames": 344,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is leaning too far forward. When you throw a punch, don't raise your shoulders; relax a bit."
+  ],
+  "augmented_labels": [
+   "Your upper body is leaning too far forward. While punching, keep your shoulders down and stay relaxed.",
+   "You are leaning your upper body too far forward. When punching, avoid raising your shoulders; try to stay relaxed.",
+   "Avoid excessive forward lean in your upper body, relax your shoulders when punching.",
+   "It's noticeable that your upper body leans too far forward. While throwing a punch, try to keep your shoulders relaxed and avoid raising them.",
+   "Try adjusting your upper body to avoid leaning too far forward. When delivering a punch, keep your shoulders relaxed instead of raising them."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-5_cam3",
+  "take": "1-5",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 3,
+  "num_frames": 198,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is leaning too far forward. When you throw a punch, don't raise your shoulders; relax a bit."
+  ],
+  "augmented_labels": [
+   "Your upper body is leaning too far forward. While punching, keep your shoulders down and stay relaxed.",
+   "You are leaning your upper body too far forward. When punching, avoid raising your shoulders; try to stay relaxed.",
+   "Avoid excessive forward lean in your upper body, relax your shoulders when punching.",
+   "It's noticeable that your upper body leans too far forward. While throwing a punch, try to keep your shoulders relaxed and avoid raising them.",
+   "Try adjusting your upper body to avoid leaning too far forward. When delivering a punch, keep your shoulders relaxed instead of raising them."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-5_cam4",
+  "take": "1-5",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 4,
+  "num_frames": 397,
+  "standard": "std_1",
+  "labels": [
+   "Your upper body is leaning too far forward. When you throw a punch, don't raise your shoulders; relax a bit."
+  ],
+  "augmented_labels": [
+   "Your upper body is leaning too far forward. While punching, keep your shoulders down and stay relaxed.",
+   "You are leaning your upper body too far forward. When punching, avoid raising your shoulders; try to stay relaxed.",
+   "Avoid excessive forward lean in your upper body, relax your shoulders when punching.",
+   "It's noticeable that your upper body leans too far forward. While throwing a punch, try to keep your shoulders relaxed and avoid raising them.",
+   "Try adjusting your upper body to avoid leaning too far forward. When delivering a punch, keep your shoulders relaxed instead of raising them."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-6_cam1",
+  "take": "1-6",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 1,
+  "num_frames": 258,
+  "standard": "std_1",
+  "labels": [
+   "Your lower back is too straight, relax it a bit, and then make sure to rotate your fist correctly."
+  ],
+  "augmented_labels": [
+   "Your lower back is too stiff, loosen it slightly, then rotate your fist correctly.",
+   "Relax your lower back slightly, and then ensure you rotate your fist correctly.",
+   "Relax your lower back slightly, and then ensure proper fist rotation.",
+   "It might help to slightly relax your lower back and then correctly rotate your fist.",
+   "Your lower back appears too straight; you might want to relax it slightly, and then ensure proper rotation of your fist."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-6_cam2",
+  "take": "1-6",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 2,
+  "num_frames": 191,
+  "standard": "std_1",
+  "labels": [
+   "Your lower back is too straight, relax it a bit, and then make sure to rotate your fist correctly."
+  ],
+  "augmented_labels": [
+   "Your lower back is too stiff, loosen it slightly, then rotate your fist correctly.",
+   "Relax your lower back slightly, and then ensure you rotate your fist correctly.",
+   "Relax your lower back slightly, and then ensure proper fist rotation.",
+   "It might help to slightly relax your lower back and then correctly rotate your fist.",
+   "Your lower back appears too straight; you might want to relax it slightly, and then ensure proper rotation of your fist."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-6_cam3",
+  "take": "1-6",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 3,
+  "num_frames": 276,
+  "standard": "std_1",
+  "labels": [
+   "Your lower back is too straight, relax it a bit, and then make sure to rotate your fist correctly."
+  ],
+  "augmented_labels": [
+   "Your lower back is too stiff, loosen it slightly, then rotate your fist correctly.",
+   "Relax your lower back slightly, and then ensure you rotate your fist correctly.",
+   "Relax your lower back slightly, and then ensure proper fist rotation.",
+   "It might help to slightly relax your lower back and then correctly rotate your fist.",
+   "Your lower back appears too straight; you might want to relax it slightly, and then ensure proper rotation of your fist."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-6_cam4",
+  "take": "1-6",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 4,
+  "num_frames": 233,
+  "standard": "std_1",
+  "labels": [
+   "Your lower back is too straight, relax it a bit, and then make sure to rotate your fist correctly."
+  ],
+  "augmented_labels": [
+   "Your lower back is too stiff, loosen it slightly, then rotate your fist correctly.",
+   "Relax your lower back slightly, and then ensure you rotate your fist correctly.",
+   "Relax your lower back slightly, and then ensure proper fist rotation.",
+   "It might help to slightly relax your lower back and then correctly rotate your fist.",
+   "Your lower back appears too straight; you might want to relax it slightly, and then ensure proper rotation of your fist."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-7_cam1",
+  "take": "1-7",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 1,
+  "num_frames": 331,
+  "standard": "std_1",
+  "labels": [
+   "Keep your weight centered between your feet, keep your upper body slightly rounded and hunched, not too straight. When punching, don't overextend; just make sure your fists rotate correctly."
+  ],
+  "augmented_labels": [
+   "Hold your weight evenly between your feet, with your upper body slightly rounded and not too straight. While punching, avoid overextending; just ensure your fists rotate properly.",
+   "Maintain balanced weight distribution between your feet, with your upper body slightly rounded and hunched rather than overly straight. Avoid overextending your punches, and ensure proper fist rotation.",
+   "Maintain a centered weight between your feet with your upper body slightly rounded and hunched, avoiding an overly straight posture. Avoid overextending when punching, and ensure your fists rotate correctly.",
+   "Your weight should remain centered between your feet, with the upper body slightly rounded and hunched rather than too straight. It's important not to overextend when punching, and ensure your fists rotate correctly.",
+   "Ensure your weight remains balanced between your feet and your upper body is slightly rounded and hunched, avoiding a too straight posture. As you punch, avoid overextending; ensure that your fists rotate properly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-7_cam2",
+  "take": "1-7",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 2,
+  "num_frames": 186,
+  "standard": "std_1",
+  "labels": [
+   "Keep your weight centered between your feet, keep your upper body slightly rounded and hunched, not too straight. When punching, don't overextend; just make sure your fists rotate correctly."
+  ],
+  "augmented_labels": [
+   "Hold your weight evenly between your feet, with your upper body slightly rounded and not too straight. While punching, avoid overextending; just ensure your fists rotate properly.",
+   "Maintain balanced weight distribution between your feet, with your upper body slightly rounded and hunched rather than overly straight. Avoid overextending your punches, and ensure proper fist rotation.",
+   "Maintain a centered weight between your feet with your upper body slightly rounded and hunched, avoiding an overly straight posture. Avoid overextending when punching, and ensure your fists rotate correctly.",
+   "Your weight should remain centered between your feet, with the upper body slightly rounded and hunched rather than too straight. It's important not to overextend when punching, and ensure your fists rotate correctly.",
+   "Ensure your weight remains balanced between your feet and your upper body is slightly rounded and hunched, avoiding a too straight posture. As you punch, avoid overextending; ensure that your fists rotate properly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-7_cam3",
+  "take": "1-7",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 3,
+  "num_frames": 298,
+  "standard": "std_1",
+  "labels": [
+   "Keep your weight centered between your feet, keep your upper body slightly rounded and hunched, not too straight. When punching, don't overextend; just make sure your fists rotate correctly."
+  ],
+  "augmented_labels": [
+   "Hold your weight evenly between your feet, with your upper body slightly rounded and not too straight. While punching, avoid overextending; just ensure your fists rotate properly.",
+   "Maintain balanced weight distribution between your feet, with your upper body slightly rounded and hunched rather than overly straight. Avoid overextending your punches, and ensure proper fist rotation.",
+   "Maintain a centered weight between your feet with your upper body slightly rounded and hunched, avoiding an overly straight posture. Avoid overextending when punching, and ensure your fists rotate correctly.",
+   "Your weight should remain centered between your feet, with the upper body slightly rounded and hunched rather than too straight. It's important not to overextend when punching, and ensure your fists rotate correctly.",
+   "Ensure your weight remains balanced between your feet and your upper body is slightly rounded and hunched, avoiding a too straight posture. As you punch, avoid overextending; ensure that your fists rotate properly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-7_cam4",
+  "take": "1-7",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 4,
+  "num_frames": 283,
+  "standard": "std_1",
+  "labels": [
+   "Keep your weight centered between your feet, keep your upper body slightly rounded and hunched, not too straight. When punching, don't overextend; just make sure your fists rotate correctly."
+  ],
+  "augmented_labels": [
+   "Hold your weight evenly between your feet, with your upper body slightly rounded and not too straight. While punching, avoid overextending; just ensure your fists rotate properly.",
+   "Maintain balanced weight distribution between your feet, with your upper body slightly rounded and hunched rather than overly straight. Avoid overextending your punches, and ensure proper fist rotation.",
+   "Maintain a centered weight between your feet with your upper body slightly rounded and hunched, avoiding an overly straight posture. Avoid overextending when punching, and ensure your fists rotate correctly.",
+   "Your weight should remain centered between your feet, with the upper body slightly rounded and hunched rather than too straight. It's important not to overextend when punching, and ensure your fists rotate correctly.",
+   "Ensure your weight remains balanced between your feet and your upper body is slightly rounded and hunched, avoiding a too straight posture. As you punch, avoid overextending; ensure that your fists rotate properly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-8_cam1",
+  "take": "1-8",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 1,
+  "num_frames": 170,
+  "standard": "std_1",
+  "labels": [
+   "Keep your eyes off the ground and look straight ahead. Don't overextend your punches; just rotate your fist to the correct position."
+  ],
+  "augmented_labels": [
+   "Look straight ahead instead of at the ground. Avoid stretching your punches too far; simply turn your fist to the right position.",
+   "Avoid looking down and maintain your gaze straight ahead. Prevent overextending your punches; simply rotate your fist into the proper position.",
+   "Avoid looking down, and maintain your gaze straight ahead. Rotate your fist to the correct position without overextending your punches.",
+   "Look straight ahead instead of at the ground, and rotate your fist to the correct position without overextending your punches.",
+   "Look straight ahead instead of at the ground. Rotate your fist to the correct position without overextending your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-8_cam2",
+  "take": "1-8",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 2,
+  "num_frames": 214,
+  "standard": "std_1",
+  "labels": [
+   "Keep your eyes off the ground and look straight ahead. Don't overextend your punches; just rotate your fist to the correct position."
+  ],
+  "augmented_labels": [
+   "Look straight ahead instead of at the ground. Avoid stretching your punches too far; simply turn your fist to the right position.",
+   "Avoid looking down and maintain your gaze straight ahead. Prevent overextending your punches; simply rotate your fist into the proper position.",
+   "Avoid looking down, and maintain your gaze straight ahead. Rotate your fist to the correct position without overextending your punches.",
+   "Look straight ahead instead of at the ground, and rotate your fist to the correct position without overextending your punches.",
+   "Look straight ahead instead of at the ground. Rotate your fist to the correct position without overextending your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-8_cam3",
+  "take": "1-8",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 3,
+  "num_frames": 171,
+  "standard": "std_1",
+  "labels": [
+   "Keep your eyes off the ground and look straight ahead. Don't overextend your punches; just rotate your fist to the correct position."
+  ],
+  "augmented_labels": [
+   "Look straight ahead instead of at the ground. Avoid stretching your punches too far; simply turn your fist to the right position.",
+   "Avoid looking down and maintain your gaze straight ahead. Prevent overextending your punches; simply rotate your fist into the proper position.",
+   "Avoid looking down, and maintain your gaze straight ahead. Rotate your fist to the correct position without overextending your punches.",
+   "Look straight ahead instead of at the ground, and rotate your fist to the correct position without overextending your punches.",
+   "Look straight ahead instead of at the ground. Rotate your fist to the correct position without overextending your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-8_cam4",
+  "take": "1-8",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 4,
+  "num_frames": 219,
+  "standard": "std_1",
+  "labels": [
+   "Keep your eyes off the ground and look straight ahead. Don't overextend your punches; just rotate your fist to the correct position."
+  ],
+  "augmented_labels": [
+   "Look straight ahead instead of at the ground. Avoid stretching your punches too far; simply turn your fist to the right position.",
+   "Avoid looking down and maintain your gaze straight ahead. Prevent overextending your punches; simply rotate your fist into the proper position.",
+   "Avoid looking down, and maintain your gaze straight ahead. Rotate your fist to the correct position without overextending your punches.",
+   "Look straight ahead instead of at the ground, and rotate your fist to the correct position without overextending your punches.",
+   "Look straight ahead instead of at the ground. Rotate your fist to the correct position without overextending your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-9_cam1",
+  "take": "1-9",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 1,
+  "num_frames": 299,
+  "standard": "std_1",
+  "labels": [
+   "During your setup, keep your fists relaxed. Tighten your fists only when you're about to strike the target. Ensure your knuckles are aligned correctly. Keep your lower body's weight centered, not leaning back, and balanced between both feet."
+  ],
+  "augmented_labels": [
+   "When setting up, have relaxed fists and tighten them just before hitting the target. Check that your knuckles are in the right position. Your lower body should have its weight balanced, centered, and evenly distributed between your feet, without leaning backward.",
+   "When setting up, maintain relaxed fists, tightening them just before striking the target. Verify correct alignment of your knuckles. Your weight in the lower body should remain centered without leaning back and be balanced between both feet.",
+   "In your setup, relax your fists, tightening them only before striking. Align your knuckles properly. Center your lower body weight without leaning back, balancing it between both feet.",
+   "While setting up, it's important to have your fists relaxed and only tighten them just before hitting the target. It's also crucial to check that your knuckles are properly aligned. Your lower body should have its weight centered, avoiding leaning back, and it should be evenly distributed between both feet.",
+   "While preparing, relax your fists and tighten them just before striking the target. Make sure your knuckles are properly aligned. Maintain a centered weight in your lower body, without leaning back, and keep it balanced between both feet."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-9_cam2",
+  "take": "1-9",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 2,
+  "num_frames": 330,
+  "standard": "std_1",
+  "labels": [
+   "During your setup, keep your fists relaxed. Tighten your fists only when you're about to strike the target. Ensure your knuckles are aligned correctly. Keep your lower body's weight centered, not leaning back, and balanced between both feet."
+  ],
+  "augmented_labels": [
+   "When setting up, have relaxed fists and tighten them just before hitting the target. Check that your knuckles are in the right position. Your lower body should have its weight balanced, centered, and evenly distributed between your feet, without leaning backward.",
+   "When setting up, maintain relaxed fists, tightening them just before striking the target. Verify correct alignment of your knuckles. Your weight in the lower body should remain centered without leaning back and be balanced between both feet.",
+   "In your setup, relax your fists, tightening them only before striking. Align your knuckles properly. Center your lower body weight without leaning back, balancing it between both feet.",
+   "While setting up, it's important to have your fists relaxed and only tighten them just before hitting the target. It's also crucial to check that your knuckles are properly aligned. Your lower body should have its weight centered, avoiding leaning back, and it should be evenly distributed between both feet.",
+   "While preparing, relax your fists and tighten them just before striking the target. Make sure your knuckles are properly aligned. Maintain a centered weight in your lower body, without leaning back, and keep it balanced between both feet."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-9_cam3",
+  "take": "1-9",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 3,
+  "num_frames": 341,
+  "standard": "std_1",
+  "labels": [
+   "During your setup, keep your fists relaxed. Tighten your fists only when you're about to strike the target. Ensure your knuckles are aligned correctly. Keep your lower body's weight centered, not leaning back, and balanced between both feet."
+  ],
+  "augmented_labels": [
+   "When setting up, have relaxed fists and tighten them just before hitting the target. Check that your knuckles are in the right position. Your lower body should have its weight balanced, centered, and evenly distributed between your feet, without leaning backward.",
+   "When setting up, maintain relaxed fists, tightening them just before striking the target. Verify correct alignment of your knuckles. Your weight in the lower body should remain centered without leaning back and be balanced between both feet.",
+   "In your setup, relax your fists, tightening them only before striking. Align your knuckles properly. Center your lower body weight without leaning back, balancing it between both feet.",
+   "While setting up, it's important to have your fists relaxed and only tighten them just before hitting the target. It's also crucial to check that your knuckles are properly aligned. Your lower body should have its weight centered, avoiding leaning back, and it should be evenly distributed between both feet.",
+   "While preparing, relax your fists and tighten them just before striking the target. Make sure your knuckles are properly aligned. Maintain a centered weight in your lower body, without leaning back, and keep it balanced between both feet."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-9_cam4",
+  "take": "1-9",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 4,
+  "num_frames": 445,
+  "standard": "std_1",
+  "labels": [
+   "During your setup, keep your fists relaxed. Tighten your fists only when you're about to strike the target. Ensure your knuckles are aligned correctly. Keep your lower body's weight centered, not leaning back, and balanced between both feet."
+  ],
+  "augmented_labels": [
+   "When setting up, have relaxed fists and tighten them just before hitting the target. Check that your knuckles are in the right position. Your lower body should have its weight balanced, centered, and evenly distributed between your feet, without leaning backward.",
+   "When setting up, maintain relaxed fists, tightening them just before striking the target. Verify correct alignment of your knuckles. Your weight in the lower body should remain centered without leaning back and be balanced between both feet.",
+   "In your setup, relax your fists, tightening them only before striking. Align your knuckles properly. Center your lower body weight without leaning back, balancing it between both feet.",
+   "While setting up, it's important to have your fists relaxed and only tighten them just before hitting the target. It's also crucial to check that your knuckles are properly aligned. Your lower body should have its weight centered, avoiding leaning back, and it should be evenly distributed between both feet.",
+   "While preparing, relax your fists and tighten them just before striking the target. Make sure your knuckles are properly aligned. Maintain a centered weight in your lower body, without leaning back, and keep it balanced between both feet."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-10_cam1",
+  "take": "1-10",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 1,
+  "num_frames": 197,
+  "standard": "std_1",
+  "labels": [
+   "When throwing a punch, avoid overextending. Tighten your fist just before impact, align your knuckles properly, and don't stop at your chest after striking."
+  ],
+  "augmented_labels": [
+   "Don't overreach when you punch, clench your fist right before it hits, align your knuckles correctly, and continue your movement past your chest after impact.",
+   "Refrain from overextending when throwing a punch. Tighten your fist just before making contact, ensure proper knuckle alignment, and continue past your chest after striking.",
+   "Avoid overextending when punching. Tighten your fist right before impact, align your knuckles correctly, and ensure the punch doesn't end at your chest.",
+   "While throwing a punch, it's important not to overextend. Just before impact, tighten your fist and ensure your knuckles are aligned properly, continuing past your chest after striking.",
+   "Be mindful of not overextending when throwing a punch. Tighten your fist right before impact, keep your knuckles aligned, and continue the motion beyond your chest after striking."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-10_cam2",
+  "take": "1-10",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 2,
+  "num_frames": 249,
+  "standard": "std_1",
+  "labels": [
+   "When throwing a punch, avoid overextending. Tighten your fist just before impact, align your knuckles properly, and don't stop at your chest after striking."
+  ],
+  "augmented_labels": [
+   "Don't overreach when you punch, clench your fist right before it hits, align your knuckles correctly, and continue your movement past your chest after impact.",
+   "Refrain from overextending when throwing a punch. Tighten your fist just before making contact, ensure proper knuckle alignment, and continue past your chest after striking.",
+   "Avoid overextending when punching. Tighten your fist right before impact, align your knuckles correctly, and ensure the punch doesn't end at your chest.",
+   "While throwing a punch, it's important not to overextend. Just before impact, tighten your fist and ensure your knuckles are aligned properly, continuing past your chest after striking.",
+   "Be mindful of not overextending when throwing a punch. Tighten your fist right before impact, keep your knuckles aligned, and continue the motion beyond your chest after striking."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-10_cam3",
+  "take": "1-10",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 3,
+  "num_frames": 220,
+  "standard": "std_1",
+  "labels": [
+   "When throwing a punch, avoid overextending. Tighten your fist just before impact, align your knuckles properly, and don't stop at your chest after striking."
+  ],
+  "augmented_labels": [
+   "Don't overreach when you punch, clench your fist right before it hits, align your knuckles correctly, and continue your movement past your chest after impact.",
+   "Refrain from overextending when throwing a punch. Tighten your fist just before making contact, ensure proper knuckle alignment, and continue past your chest after striking.",
+   "Avoid overextending when punching. Tighten your fist right before impact, align your knuckles correctly, and ensure the punch doesn't end at your chest.",
+   "While throwing a punch, it's important not to overextend. Just before impact, tighten your fist and ensure your knuckles are aligned properly, continuing past your chest after striking.",
+   "Be mindful of not overextending when throwing a punch. Tighten your fist right before impact, keep your knuckles aligned, and continue the motion beyond your chest after striking."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "1-10_cam4",
+  "take": "1-10",
+  "punch_id": 1,
+  "punch_type": "Jab",
+  "camera_view": 4,
+  "num_frames": 309,
+  "standard": "std_1",
+  "labels": [
+   "When throwing a punch, avoid overextending. Tighten your fist just before impact, align your knuckles properly, and don't stop at your chest after striking."
+  ],
+  "augmented_labels": [
+   "Don't overreach when you punch, clench your fist right before it hits, align your knuckles correctly, and continue your movement past your chest after impact.",
+   "Refrain from overextending when throwing a punch. Tighten your fist just before making contact, ensure proper knuckle alignment, and continue past your chest after striking.",
+   "Avoid overextending when punching. Tighten your fist right before impact, align your knuckles correctly, and ensure the punch doesn't end at your chest.",
+   "While throwing a punch, it's important not to overextend. Just before impact, tighten your fist and ensure your knuckles are aligned properly, continuing past your chest after striking.",
+   "Be mindful of not overextending when throwing a punch. Tighten your fist right before impact, keep your knuckles aligned, and continue the motion beyond your chest after striking."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-1_cam1",
+  "take": "2-1",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 1,
+  "num_frames": 199,
+  "standard": "std_2",
+  "labels": [
+   "As you rotate your body, let your fist naturally follow through with the motion, while keeping your face pointed straight ahead."
+  ],
+  "augmented_labels": [
+   "When rotating your body, allow your fist to follow the movement naturally, keeping your face facing forward.",
+   "While rotating your body, allow your fist to naturally follow the motion, ensuring your face remains pointed straight ahead.",
+   "Rotate your body and allow your fist to follow naturally, while keeping your face facing forward.",
+   "When rotating your body, allow your fist to move naturally with the motion, maintaining your face facing forward.",
+   "While rotating your body, allow your fist to naturally follow the motion, ensuring your face remains facing straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-1_cam2",
+  "take": "2-1",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 2,
+  "num_frames": 205,
+  "standard": "std_2",
+  "labels": [
+   "As you rotate your body, let your fist naturally follow through with the motion, while keeping your face pointed straight ahead."
+  ],
+  "augmented_labels": [
+   "When rotating your body, allow your fist to follow the movement naturally, keeping your face facing forward.",
+   "While rotating your body, allow your fist to naturally follow the motion, ensuring your face remains pointed straight ahead.",
+   "Rotate your body and allow your fist to follow naturally, while keeping your face facing forward.",
+   "When rotating your body, allow your fist to move naturally with the motion, maintaining your face facing forward.",
+   "While rotating your body, allow your fist to naturally follow the motion, ensuring your face remains facing straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-1_cam3",
+  "take": "2-1",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 3,
+  "num_frames": 174,
+  "standard": "std_2",
+  "labels": [
+   "As you rotate your body, let your fist naturally follow through with the motion, while keeping your face pointed straight ahead."
+  ],
+  "augmented_labels": [
+   "When rotating your body, allow your fist to follow the movement naturally, keeping your face facing forward.",
+   "While rotating your body, allow your fist to naturally follow the motion, ensuring your face remains pointed straight ahead.",
+   "Rotate your body and allow your fist to follow naturally, while keeping your face facing forward.",
+   "When rotating your body, allow your fist to move naturally with the motion, maintaining your face facing forward.",
+   "While rotating your body, allow your fist to naturally follow the motion, ensuring your face remains facing straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-1_cam4",
+  "take": "2-1",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 4,
+  "num_frames": 283,
+  "standard": "std_2",
+  "labels": [
+   "As you rotate your body, let your fist naturally follow through with the motion, while keeping your face pointed straight ahead."
+  ],
+  "augmented_labels": [
+   "When rotating your body, allow your fist to follow the movement naturally, keeping your face facing forward.",
+   "While rotating your body, allow your fist to naturally follow the motion, ensuring your face remains pointed straight ahead.",
+   "Rotate your body and allow your fist to follow naturally, while keeping your face facing forward.",
+   "When rotating your body, allow your fist to move naturally with the motion, maintaining your face facing forward.",
+   "While rotating your body, allow your fist to naturally follow the motion, ensuring your face remains facing straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-2_cam1",
+  "take": "2-2",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 1,
+  "num_frames": 306,
+  "standard": "std_2",
+  "labels": [
+   "Rotate your hips, keep your guard up on either side of your chin, and make sure your fists are positioned on either side of your chin, not directly in front of it."
+  ],
+  "augmented_labels": [
+   "Twist your hips with your guard up, and ensure your fists are on the sides of your chin, not in front of it.",
+   "Turn your hips, maintain a guard beside each side of your chin, ensuring your fists are positioned to the sides of your chin rather than directly in front.",
+   "Keep your hips rotating, your guard up beside your chin, and your fists at the sides of your chin instead of in front.",
+   "Pivot your hips while maintaining your guard on either side of your chin, ensuring your fists are placed on the sides rather than directly in front.",
+   "Rotate your hips, maintain your guard beside your chin, and ensure your fists are aligned on either side of your chin, avoiding placing them directly in front."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-2_cam2",
+  "take": "2-2",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 2,
+  "num_frames": 340,
+  "standard": "std_2",
+  "labels": [
+   "Rotate your hips, keep your guard up on either side of your chin, and make sure your fists are positioned on either side of your chin, not directly in front of it."
+  ],
+  "augmented_labels": [
+   "Twist your hips with your guard up, and ensure your fists are on the sides of your chin, not in front of it.",
+   "Turn your hips, maintain a guard beside each side of your chin, ensuring your fists are positioned to the sides of your chin rather than directly in front.",
+   "Keep your hips rotating, your guard up beside your chin, and your fists at the sides of your chin instead of in front.",
+   "Pivot your hips while maintaining your guard on either side of your chin, ensuring your fists are placed on the sides rather than directly in front.",
+   "Rotate your hips, maintain your guard beside your chin, and ensure your fists are aligned on either side of your chin, avoiding placing them directly in front."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-2_cam3",
+  "take": "2-2",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 3,
+  "num_frames": 253,
+  "standard": "std_2",
+  "labels": [
+   "Rotate your hips, keep your guard up on either side of your chin, and make sure your fists are positioned on either side of your chin, not directly in front of it."
+  ],
+  "augmented_labels": [
+   "Twist your hips with your guard up, and ensure your fists are on the sides of your chin, not in front of it.",
+   "Turn your hips, maintain a guard beside each side of your chin, ensuring your fists are positioned to the sides of your chin rather than directly in front.",
+   "Keep your hips rotating, your guard up beside your chin, and your fists at the sides of your chin instead of in front.",
+   "Pivot your hips while maintaining your guard on either side of your chin, ensuring your fists are placed on the sides rather than directly in front.",
+   "Rotate your hips, maintain your guard beside your chin, and ensure your fists are aligned on either side of your chin, avoiding placing them directly in front."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-2_cam4",
+  "take": "2-2",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 4,
+  "num_frames": 296,
+  "standard": "std_2",
+  "labels": [
+   "Rotate your hips, keep your guard up on either side of your chin, and make sure your fists are positioned on either side of your chin, not directly in front of it."
+  ],
+  "augmented_labels": [
+   "Twist your hips with your guard up, and ensure your fists are on the sides of your chin, not in front of it.",
+   "Turn your hips, maintain a guard beside each side of your chin, ensuring your fists are positioned to the sides of your chin rather than directly in front.",
+   "Keep your hips rotating, your guard up beside your chin, and your fists at the sides of your chin instead of in front.",
+   "Pivot your hips while maintaining your guard on either side of your chin, ensuring your fists are placed on the sides rather than directly in front.",
+   "Rotate your hips, maintain your guard beside your chin, and ensure your fists are aligned on either side of your chin, avoiding placing them directly in front."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-3_cam1",
+  "take": "2-3",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 1,
+  "num_frames": 480,
+  "standard": "std_2",
+  "labels": [
+   "Keep your fists on either side of your chin, not directly in front of it."
+  ],
+  "augmented_labels": [
+   "Your fists should be placed on either side of your chin, not directly in front.",
+   "Your fists should be positioned on either side of your chin, rather than directly in front of it.",
+   "Your fists should be positioned on either side of your chin, rather than directly in front.",
+   "Your fists should stay on either side of your chin, rather than directly in front.",
+   "Position your fists on either side of your chin rather than right in front of it."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-3_cam2",
+  "take": "2-3",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 2,
+  "num_frames": 465,
+  "standard": "std_2",
+  "labels": [
+   "Keep your fists on either side of your chin, not directly in front of it."
+  ],
+  "augmented_labels": [
+   "Your fists should be placed on either side of your chin, not directly in front.",
+   "Your fists should be positioned on either side of your chin, rather than directly in front of it.",
+   "Your fists should be positioned on either side of your chin, rather than directly in front.",
+   "Your fists should stay on either side of your chin, rather than directly in front.",
+   "Position your fists on either side of your chin rather than right in front of it."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-3_cam3",
+  "take": "2-3",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 3,
+  "num_frames": 593,
+  "standard": "std_2",
+  "labels": [
+   "Keep your fists on either side of your chin, not directly in front of it."
+  ],
+  "augmented_labels": [
+   "Your fists should be placed on either side of your chin, not directly in front.",
+   "Your fists should be positioned on either side of your chin, rather than directly in front of it.",
+   "Your fists should be positioned on either side of your chin, rather than directly in front.",
+   "Your fists should stay on either side of your chin, rather than directly in front.",
+   "Position your fists on either side of your chin rather than right in front of it."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-3_cam4",
+  "take": "2-3",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 4,
+  "num_frames": 540,
+  "standard": "std_2",
+  "labels": [
+   "Keep your fists on either side of your chin, not directly in front of it."
+  ],
+  "augmented_labels": [
+   "Your fists should be placed on either side of your chin, not directly in front.",
+   "Your fists should be positioned on either side of your chin, rather than directly in front of it.",
+   "Your fists should be positioned on either side of your chin, rather than directly in front.",
+   "Your fists should stay on either side of your chin, rather than directly in front.",
+   "Position your fists on either side of your chin rather than right in front of it."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-4_cam1",
+  "take": "2-4",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 1,
+  "num_frames": 497,
+  "standard": "std_2",
+  "labels": [
+   "Keep your head straight and look directly ahead."
+  ],
+  "augmented_labels": [
+   "Hold your head up and look forward.",
+   "Your head should remain straight, and your gaze should be directed forward.",
+   "Keep your head level and face forward.",
+   "Your head should remain straight, with your gaze directed forward.",
+   "Maintain a straight head position and direct your gaze forward."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-4_cam2",
+  "take": "2-4",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 2,
+  "num_frames": 375,
+  "standard": "std_2",
+  "labels": [
+   "Keep your head straight and look directly ahead."
+  ],
+  "augmented_labels": [
+   "Hold your head up and look forward.",
+   "Your head should remain straight, and your gaze should be directed forward.",
+   "Keep your head level and face forward.",
+   "Your head should remain straight, with your gaze directed forward.",
+   "Maintain a straight head position and direct your gaze forward."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-4_cam3",
+  "take": "2-4",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 3,
+  "num_frames": 338,
+  "standard": "std_2",
+  "labels": [
+   "Keep your head straight and look directly ahead."
+  ],
+  "augmented_labels": [
+   "Hold your head up and look forward.",
+   "Your head should remain straight, and your gaze should be directed forward.",
+   "Keep your head level and face forward.",
+   "Your head should remain straight, with your gaze directed forward.",
+   "Maintain a straight head position and direct your gaze forward."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-4_cam4",
+  "take": "2-4",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 4,
+  "num_frames": 507,
+  "standard": "std_2",
+  "labels": [
+   "Keep your head straight and look directly ahead."
+  ],
+  "augmented_labels": [
+   "Hold your head up and look forward.",
+   "Your head should remain straight, and your gaze should be directed forward.",
+   "Keep your head level and face forward.",
+   "Your head should remain straight, with your gaze directed forward.",
+   "Maintain a straight head position and direct your gaze forward."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-5_cam1",
+  "take": "2-5",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 1,
+  "num_frames": 497,
+  "standard": "std_2",
+  "labels": [
+   "Engage your hips to rotate your body, and keep your chin tucked in."
+  ],
+  "augmented_labels": [
+   "Twist your hips to turn your body, and tuck your chin in.",
+   "Rotate your body by engaging your hips while keeping your chin tucked in.",
+   "Rotate your body using your hips, and tuck your chin in.",
+   "Rotate your body by engaging your hips while tucking your chin in.",
+   "Rotate your body by using your hips, while ensuring your chin remains tucked in."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-5_cam2",
+  "take": "2-5",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 2,
+  "num_frames": 375,
+  "standard": "std_2",
+  "labels": [
+   "Engage your hips to rotate your body, and keep your chin tucked in."
+  ],
+  "augmented_labels": [
+   "Twist your hips to turn your body, and tuck your chin in.",
+   "Rotate your body by engaging your hips while keeping your chin tucked in.",
+   "Rotate your body using your hips, and tuck your chin in.",
+   "Rotate your body by engaging your hips while tucking your chin in.",
+   "Rotate your body by using your hips, while ensuring your chin remains tucked in."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-5_cam3",
+  "take": "2-5",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 3,
+  "num_frames": 338,
+  "standard": "std_2",
+  "labels": [
+   "Engage your hips to rotate your body, and keep your chin tucked in."
+  ],
+  "augmented_labels": [
+   "Twist your hips to turn your body, and tuck your chin in.",
+   "Rotate your body by engaging your hips while keeping your chin tucked in.",
+   "Rotate your body using your hips, and tuck your chin in.",
+   "Rotate your body by engaging your hips while tucking your chin in.",
+   "Rotate your body by using your hips, while ensuring your chin remains tucked in."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-5_cam4",
+  "take": "2-5",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 4,
+  "num_frames": 507,
+  "standard": "std_2",
+  "labels": [
+   "Engage your hips to rotate your body, and keep your chin tucked in."
+  ],
+  "augmented_labels": [
+   "Twist your hips to turn your body, and tuck your chin in.",
+   "Rotate your body by engaging your hips while keeping your chin tucked in.",
+   "Rotate your body using your hips, and tuck your chin in.",
+   "Rotate your body by engaging your hips while tucking your chin in.",
+   "Rotate your body by using your hips, while ensuring your chin remains tucked in."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "2-6_cam1",
+  "take": "2-6",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 1,
+  "num_frames": 432,
+  "standard": "std_2",
+  "labels": [],
+  "augmented_labels": [],
+  "note": "No coach sentence was recorded for this take; labels left empty."
+ },
+ {
+  "clip": "2-6_cam2",
+  "take": "2-6",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 2,
+  "num_frames": 365,
+  "standard": "std_2",
+  "labels": [],
+  "augmented_labels": [],
+  "note": "No coach sentence was recorded for this take; labels left empty."
+ },
+ {
+  "clip": "2-6_cam3",
+  "take": "2-6",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 3,
+  "num_frames": 276,
+  "standard": "std_2",
+  "labels": [],
+  "augmented_labels": [],
+  "note": "No coach sentence was recorded for this take; labels left empty."
+ },
+ {
+  "clip": "2-6_cam4",
+  "take": "2-6",
+  "punch_id": 2,
+  "punch_type": "Cross",
+  "camera_view": 4,
+  "num_frames": 383,
+  "standard": "std_2",
+  "labels": [],
+  "augmented_labels": [],
+  "note": "No coach sentence was recorded for this take; labels left empty."
+ },
+ {
+  "clip": "3-1_cam1",
+  "take": "3-1",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 1,
+  "num_frames": 367,
+  "standard": "std_3",
+  "labels": [
+   "Use your hips to rotate your body, and make sure to turn your head along with it."
+  ],
+  "augmented_labels": [
+   "Rotate your body using your hips, and turn your head at the same time.",
+   "Rotate your body with your hips while turning your head as well.",
+   "Rotate your body with your hips, ensuring your head turns with it.",
+   "Rotate your body using your hips, and turn your head as well.",
+   "Rotate your body with your hips, turning your head simultaneously."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-1_cam2",
+  "take": "3-1",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 2,
+  "num_frames": 357,
+  "standard": "std_3",
+  "labels": [
+   "Use your hips to rotate your body, and make sure to turn your head along with it."
+  ],
+  "augmented_labels": [
+   "Rotate your body using your hips, and turn your head at the same time.",
+   "Rotate your body with your hips while turning your head as well.",
+   "Rotate your body with your hips, ensuring your head turns with it.",
+   "Rotate your body using your hips, and turn your head as well.",
+   "Rotate your body with your hips, turning your head simultaneously."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-1_cam3",
+  "take": "3-1",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 3,
+  "num_frames": 279,
+  "standard": "std_3",
+  "labels": [
+   "Use your hips to rotate your body, and make sure to turn your head along with it."
+  ],
+  "augmented_labels": [
+   "Rotate your body using your hips, and turn your head at the same time.",
+   "Rotate your body with your hips while turning your head as well.",
+   "Rotate your body with your hips, ensuring your head turns with it.",
+   "Rotate your body using your hips, and turn your head as well.",
+   "Rotate your body with your hips, turning your head simultaneously."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-1_cam4",
+  "take": "3-1",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 4,
+  "num_frames": 298,
+  "standard": "std_3",
+  "labels": [
+   "Use your hips to rotate your body, and make sure to turn your head along with it."
+  ],
+  "augmented_labels": [
+   "Rotate your body using your hips, and turn your head at the same time.",
+   "Rotate your body with your hips while turning your head as well.",
+   "Rotate your body with your hips, ensuring your head turns with it.",
+   "Rotate your body using your hips, and turn your head as well.",
+   "Rotate your body with your hips, turning your head simultaneously."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-2_cam1",
+  "take": "3-2",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 1,
+  "num_frames": 280,
+  "standard": "std_3",
+  "labels": [
+   "When rotating your hips, don't stick your butt out. Keep your head from turning with your hips, and ensure your upper body doesn't lean forward."
+  ],
+  "augmented_labels": [
+   "As you rotate your hips, avoid pushing your butt out. Make sure your head stays still and your upper body remains upright.",
+   "As you rotate your hips, avoid sticking your butt out. Avoid turning your head along with your hips, and maintain your upper body in an upright position without leaning forward.",
+   "Avoid sticking your butt out while rotating your hips, keep your head from turning with your hips, and ensure your upper body remains upright.",
+   "During the hip rotation, avoid sticking your butt out. Maintain your head’s position without turning it along with your hips, and ensure your upper body stays upright without leaning forward.",
+   "Avoid sticking your butt out while rotating your hips. Keep your head steady, not moving with your hips, and make sure your upper body remains upright."
+  ],
+  "note": "No Chinese source sentence was found for this take; the origin of the English sentence is not documented."
+ },
+ {
+  "clip": "3-2_cam2",
+  "take": "3-2",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 2,
+  "num_frames": 438,
+  "standard": "std_3",
+  "labels": [
+   "When rotating your hips, don't stick your butt out. Keep your head from turning with your hips, and ensure your upper body doesn't lean forward."
+  ],
+  "augmented_labels": [
+   "As you rotate your hips, avoid pushing your butt out. Make sure your head stays still and your upper body remains upright.",
+   "As you rotate your hips, avoid sticking your butt out. Avoid turning your head along with your hips, and maintain your upper body in an upright position without leaning forward.",
+   "Avoid sticking your butt out while rotating your hips, keep your head from turning with your hips, and ensure your upper body remains upright.",
+   "During the hip rotation, avoid sticking your butt out. Maintain your head’s position without turning it along with your hips, and ensure your upper body stays upright without leaning forward.",
+   "Avoid sticking your butt out while rotating your hips. Keep your head steady, not moving with your hips, and make sure your upper body remains upright."
+  ],
+  "note": "No Chinese source sentence was found for this take; the origin of the English sentence is not documented."
+ },
+ {
+  "clip": "3-2_cam3",
+  "take": "3-2",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 3,
+  "num_frames": 257,
+  "standard": "std_3",
+  "labels": [
+   "When rotating your hips, don't stick your butt out. Keep your head from turning with your hips, and ensure your upper body doesn't lean forward."
+  ],
+  "augmented_labels": [
+   "As you rotate your hips, avoid pushing your butt out. Make sure your head stays still and your upper body remains upright.",
+   "As you rotate your hips, avoid sticking your butt out. Avoid turning your head along with your hips, and maintain your upper body in an upright position without leaning forward.",
+   "Avoid sticking your butt out while rotating your hips, keep your head from turning with your hips, and ensure your upper body remains upright.",
+   "During the hip rotation, avoid sticking your butt out. Maintain your head’s position without turning it along with your hips, and ensure your upper body stays upright without leaning forward.",
+   "Avoid sticking your butt out while rotating your hips. Keep your head steady, not moving with your hips, and make sure your upper body remains upright."
+  ],
+  "note": "No Chinese source sentence was found for this take; the origin of the English sentence is not documented."
+ },
+ {
+  "clip": "3-2_cam4",
+  "take": "3-2",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 4,
+  "num_frames": 229,
+  "standard": "std_3",
+  "labels": [
+   "When rotating your hips, don't stick your butt out. Keep your head from turning with your hips, and ensure your upper body doesn't lean forward."
+  ],
+  "augmented_labels": [
+   "As you rotate your hips, avoid pushing your butt out. Make sure your head stays still and your upper body remains upright.",
+   "As you rotate your hips, avoid sticking your butt out. Avoid turning your head along with your hips, and maintain your upper body in an upright position without leaning forward.",
+   "Avoid sticking your butt out while rotating your hips, keep your head from turning with your hips, and ensure your upper body remains upright.",
+   "During the hip rotation, avoid sticking your butt out. Maintain your head’s position without turning it along with your hips, and ensure your upper body stays upright without leaning forward.",
+   "Avoid sticking your butt out while rotating your hips. Keep your head steady, not moving with your hips, and make sure your upper body remains upright."
+  ],
+  "note": "No Chinese source sentence was found for this take; the origin of the English sentence is not documented."
+ },
+ {
+  "clip": "3-3_cam1",
+  "take": "3-3",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 1,
+  "num_frames": 384,
+  "standard": "std_3",
+  "labels": [
+   "Keep facing your opponent, don't lock your front knee, pivot with your hips naturally, and don't stick out your rear."
+  ],
+  "augmented_labels": [
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and avoid sticking out your rear.",
+   "Face your opponent continuously, avoid locking your front knee, pivot your hips in a natural manner, and refrain from sticking out your rear.",
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and refrain from sticking out your rear.",
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and avoid sticking out your rear.",
+   "Ensure you maintain a forward stance towards your opponent, keep the front knee flexible, pivot the hips smoothly, and avoid protruding your rear."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-3_cam2",
+  "take": "3-3",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 2,
+  "num_frames": 396,
+  "standard": "std_3",
+  "labels": [
+   "Keep facing your opponent, don't lock your front knee, pivot with your hips naturally, and don't stick out your rear."
+  ],
+  "augmented_labels": [
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and avoid sticking out your rear.",
+   "Face your opponent continuously, avoid locking your front knee, pivot your hips in a natural manner, and refrain from sticking out your rear.",
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and refrain from sticking out your rear.",
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and avoid sticking out your rear.",
+   "Ensure you maintain a forward stance towards your opponent, keep the front knee flexible, pivot the hips smoothly, and avoid protruding your rear."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-3_cam3",
+  "take": "3-3",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 3,
+  "num_frames": 399,
+  "standard": "std_3",
+  "labels": [
+   "Keep facing your opponent, don't lock your front knee, pivot with your hips naturally, and don't stick out your rear."
+  ],
+  "augmented_labels": [
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and avoid sticking out your rear.",
+   "Face your opponent continuously, avoid locking your front knee, pivot your hips in a natural manner, and refrain from sticking out your rear.",
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and refrain from sticking out your rear.",
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and avoid sticking out your rear.",
+   "Ensure you maintain a forward stance towards your opponent, keep the front knee flexible, pivot the hips smoothly, and avoid protruding your rear."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-3_cam4",
+  "take": "3-3",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 4,
+  "num_frames": 327,
+  "standard": "std_3",
+  "labels": [
+   "Keep facing your opponent, don't lock your front knee, pivot with your hips naturally, and don't stick out your rear."
+  ],
+  "augmented_labels": [
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and avoid sticking out your rear.",
+   "Face your opponent continuously, avoid locking your front knee, pivot your hips in a natural manner, and refrain from sticking out your rear.",
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and refrain from sticking out your rear.",
+   "Face your opponent, avoid locking your front knee, pivot your hips naturally, and avoid sticking out your rear.",
+   "Ensure you maintain a forward stance towards your opponent, keep the front knee flexible, pivot the hips smoothly, and avoid protruding your rear."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-4_cam1",
+  "take": "3-4",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 1,
+  "num_frames": 408,
+  "standard": "std_3",
+  "labels": [
+   "Rotate your hips to drive your upper body into the punch, keeping your eyes focused straight ahead."
+  ],
+  "augmented_labels": [
+   "Turn your hips to power your upper body into the punch while looking straight ahead.",
+   "Your hips should rotate to propel your upper body into the punch, while your eyes remain focused straight ahead.",
+   "Rotate the hips to propel the upper body into the punch while keeping the eyes directed straight ahead.",
+   "Your hips should rotate to propel your upper body into the punch, while your eyes remain focused straight ahead.",
+   "Your hips should rotate to power your upper body into the punch while your eyes remain focused straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-4_cam2",
+  "take": "3-4",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 2,
+  "num_frames": 319,
+  "standard": "std_3",
+  "labels": [
+   "Rotate your hips to drive your upper body into the punch, keeping your eyes focused straight ahead."
+  ],
+  "augmented_labels": [
+   "Turn your hips to power your upper body into the punch while looking straight ahead.",
+   "Your hips should rotate to propel your upper body into the punch, while your eyes remain focused straight ahead.",
+   "Rotate the hips to propel the upper body into the punch while keeping the eyes directed straight ahead.",
+   "Your hips should rotate to propel your upper body into the punch, while your eyes remain focused straight ahead.",
+   "Your hips should rotate to power your upper body into the punch while your eyes remain focused straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-4_cam3",
+  "take": "3-4",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 3,
+  "num_frames": 358,
+  "standard": "std_3",
+  "labels": [
+   "Rotate your hips to drive your upper body into the punch, keeping your eyes focused straight ahead."
+  ],
+  "augmented_labels": [
+   "Turn your hips to power your upper body into the punch while looking straight ahead.",
+   "Your hips should rotate to propel your upper body into the punch, while your eyes remain focused straight ahead.",
+   "Rotate the hips to propel the upper body into the punch while keeping the eyes directed straight ahead.",
+   "Your hips should rotate to propel your upper body into the punch, while your eyes remain focused straight ahead.",
+   "Your hips should rotate to power your upper body into the punch while your eyes remain focused straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-4_cam4",
+  "take": "3-4",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 4,
+  "num_frames": 343,
+  "standard": "std_3",
+  "labels": [
+   "Rotate your hips to drive your upper body into the punch, keeping your eyes focused straight ahead."
+  ],
+  "augmented_labels": [
+   "Turn your hips to power your upper body into the punch while looking straight ahead.",
+   "Your hips should rotate to propel your upper body into the punch, while your eyes remain focused straight ahead.",
+   "Rotate the hips to propel the upper body into the punch while keeping the eyes directed straight ahead.",
+   "Your hips should rotate to propel your upper body into the punch, while your eyes remain focused straight ahead.",
+   "Your hips should rotate to power your upper body into the punch while your eyes remain focused straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-5_cam1",
+  "take": "3-5",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 1,
+  "num_frames": 425,
+  "standard": "std_3",
+  "labels": [
+   "Rotate your hips, don't twist your waist."
+  ],
+  "augmented_labels": [
+   "Turn your hips, not your waist.",
+   "Move your hips, refraining from twisting your waist.",
+   "Rotate the hips without twisting the waist.",
+   "You should rotate your hips instead of twisting your waist.",
+   "Turn your hips and keep your waist steady."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-5_cam2",
+  "take": "3-5",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 2,
+  "num_frames": 317,
+  "standard": "std_3",
+  "labels": [
+   "Rotate your hips, don't twist your waist."
+  ],
+  "augmented_labels": [
+   "Turn your hips, not your waist.",
+   "Move your hips, refraining from twisting your waist.",
+   "Rotate the hips without twisting the waist.",
+   "You should rotate your hips instead of twisting your waist.",
+   "Turn your hips and keep your waist steady."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-5_cam3",
+  "take": "3-5",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 3,
+  "num_frames": 392,
+  "standard": "std_3",
+  "labels": [
+   "Rotate your hips, don't twist your waist."
+  ],
+  "augmented_labels": [
+   "Turn your hips, not your waist.",
+   "Move your hips, refraining from twisting your waist.",
+   "Rotate the hips without twisting the waist.",
+   "You should rotate your hips instead of twisting your waist.",
+   "Turn your hips and keep your waist steady."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "3-5_cam4",
+  "take": "3-5",
+  "punch_id": 3,
+  "punch_type": "Lead Hook",
+  "camera_view": 4,
+  "num_frames": 406,
+  "standard": "std_3",
+  "labels": [
+   "Rotate your hips, don't twist your waist."
+  ],
+  "augmented_labels": [
+   "Turn your hips, not your waist.",
+   "Move your hips, refraining from twisting your waist.",
+   "Rotate the hips without twisting the waist.",
+   "You should rotate your hips instead of twisting your waist.",
+   "Turn your hips and keep your waist steady."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-1_cam1",
+  "take": "4-1",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 1,
+  "num_frames": 468,
+  "standard": "std_4",
+  "labels": [
+   "Lift your back heel slightly and rotate your hips and knees. As you punch, let your elbow naturally rise to align with your shoulder and fist."
+  ],
+  "augmented_labels": [
+   "Raise your back heel a bit and turn your hips and knees. When you punch, your elbow should naturally move up to be in line with your shoulder and fist.",
+   "Elevate your back heel a bit and rotate your hips and knees. While punching, allow your elbow to naturally rise so that it aligns with your shoulder and fist.",
+   "Raise your back heel a little and turn your hips and knees. Allow your elbow to naturally lift to align with your shoulder and fist when you punch.",
+   "Your back heel should be lifted slightly while your hips and knees rotate. As you punch, allow your elbow to rise naturally in alignment with your shoulder and fist.",
+   "Raise your back heel a bit while rotating your hips and knees. Allow your elbow to naturally come up, aligning with your shoulder and fist as you punch."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-1_cam2",
+  "take": "4-1",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 2,
+  "num_frames": 506,
+  "standard": "std_4",
+  "labels": [
+   "Lift your back heel slightly and rotate your hips and knees. As you punch, let your elbow naturally rise to align with your shoulder and fist."
+  ],
+  "augmented_labels": [
+   "Raise your back heel a bit and turn your hips and knees. When you punch, your elbow should naturally move up to be in line with your shoulder and fist.",
+   "Elevate your back heel a bit and rotate your hips and knees. While punching, allow your elbow to naturally rise so that it aligns with your shoulder and fist.",
+   "Raise your back heel a little and turn your hips and knees. Allow your elbow to naturally lift to align with your shoulder and fist when you punch.",
+   "Your back heel should be lifted slightly while your hips and knees rotate. As you punch, allow your elbow to rise naturally in alignment with your shoulder and fist.",
+   "Raise your back heel a bit while rotating your hips and knees. Allow your elbow to naturally come up, aligning with your shoulder and fist as you punch."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-1_cam3",
+  "take": "4-1",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 3,
+  "num_frames": 469,
+  "standard": "std_4",
+  "labels": [
+   "Lift your back heel slightly and rotate your hips and knees. As you punch, let your elbow naturally rise to align with your shoulder and fist."
+  ],
+  "augmented_labels": [
+   "Raise your back heel a bit and turn your hips and knees. When you punch, your elbow should naturally move up to be in line with your shoulder and fist.",
+   "Elevate your back heel a bit and rotate your hips and knees. While punching, allow your elbow to naturally rise so that it aligns with your shoulder and fist.",
+   "Raise your back heel a little and turn your hips and knees. Allow your elbow to naturally lift to align with your shoulder and fist when you punch.",
+   "Your back heel should be lifted slightly while your hips and knees rotate. As you punch, allow your elbow to rise naturally in alignment with your shoulder and fist.",
+   "Raise your back heel a bit while rotating your hips and knees. Allow your elbow to naturally come up, aligning with your shoulder and fist as you punch."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-1_cam4",
+  "take": "4-1",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 4,
+  "num_frames": 534,
+  "standard": "std_4",
+  "labels": [
+   "Lift your back heel slightly and rotate your hips and knees. As you punch, let your elbow naturally rise to align with your shoulder and fist."
+  ],
+  "augmented_labels": [
+   "Raise your back heel a bit and turn your hips and knees. When you punch, your elbow should naturally move up to be in line with your shoulder and fist.",
+   "Elevate your back heel a bit and rotate your hips and knees. While punching, allow your elbow to naturally rise so that it aligns with your shoulder and fist.",
+   "Raise your back heel a little and turn your hips and knees. Allow your elbow to naturally lift to align with your shoulder and fist when you punch.",
+   "Your back heel should be lifted slightly while your hips and knees rotate. As you punch, allow your elbow to rise naturally in alignment with your shoulder and fist.",
+   "Raise your back heel a bit while rotating your hips and knees. Allow your elbow to naturally come up, aligning with your shoulder and fist as you punch."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-2_cam1",
+  "take": "4-2",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 1,
+  "num_frames": 513,
+  "standard": "std_4",
+  "labels": [
+   "When throwing a punch, don't let your head turn with it if your target is missed."
+  ],
+  "augmented_labels": [
+   "If you miss your target when throwing a punch, your head shouldn't move with the punch.",
+   "Avoid turning your head with your punch if the target is missed.",
+   "Avoid turning your head with the punch if you miss the target.",
+   "If your punch misses the target, your head should stay in place and not follow the motion.",
+   "Avoid turning your head with the punch if the target is missed."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-2_cam2",
+  "take": "4-2",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 2,
+  "num_frames": 638,
+  "standard": "std_4",
+  "labels": [
+   "When throwing a punch, don't let your head turn with it if your target is missed."
+  ],
+  "augmented_labels": [
+   "If you miss your target when throwing a punch, your head shouldn't move with the punch.",
+   "Avoid turning your head with your punch if the target is missed.",
+   "Avoid turning your head with the punch if you miss the target.",
+   "If your punch misses the target, your head should stay in place and not follow the motion.",
+   "Avoid turning your head with the punch if the target is missed."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-2_cam3",
+  "take": "4-2",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 3,
+  "num_frames": 548,
+  "standard": "std_4",
+  "labels": [
+   "When throwing a punch, don't let your head turn with it if your target is missed."
+  ],
+  "augmented_labels": [
+   "If you miss your target when throwing a punch, your head shouldn't move with the punch.",
+   "Avoid turning your head with your punch if the target is missed.",
+   "Avoid turning your head with the punch if you miss the target.",
+   "If your punch misses the target, your head should stay in place and not follow the motion.",
+   "Avoid turning your head with the punch if the target is missed."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-2_cam4",
+  "take": "4-2",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 4,
+  "num_frames": 542,
+  "standard": "std_4",
+  "labels": [
+   "When throwing a punch, don't let your head turn with it if your target is missed."
+  ],
+  "augmented_labels": [
+   "If you miss your target when throwing a punch, your head shouldn't move with the punch.",
+   "Avoid turning your head with your punch if the target is missed.",
+   "Avoid turning your head with the punch if you miss the target.",
+   "If your punch misses the target, your head should stay in place and not follow the motion.",
+   "Avoid turning your head with the punch if the target is missed."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-3_cam1",
+  "take": "4-3",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 1,
+  "num_frames": 403,
+  "standard": "std_4",
+  "labels": [
+   "Your stance is too linear and not stable enough. You're overreaching with your punches. Don't lift your chin, and avoid keeping your upper body too upright."
+  ],
+  "augmented_labels": [
+   "Your stance is too straight and lacks stability. You are stretching too far with your punches. Keep your chin down and your body slightly leaned forward.",
+   "Your stance lacks stability and is too linear. You're extending too far with your punches. Keep your chin down, and ensure your upper body isn't too straight.",
+   "Your stance lacks stability because it's too linear, and you're extending too far with your punches. Keep your chin down and avoid keeping your upper body overly upright.",
+   "The stance seems too straight and lacks stability, and there's a tendency to extend punches too far. Be mindful of lifting your chin and try not to keep your upper body too upright.",
+   "Your stance could benefit from being more stable by avoiding linear positioning. There is some overreaching in your punches, and you may want to keep your chin down while ensuring your upper body isn't too upright."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-3_cam2",
+  "take": "4-3",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 2,
+  "num_frames": 353,
+  "standard": "std_4",
+  "labels": [
+   "Your stance is too linear and not stable enough. You're overreaching with your punches. Don't lift your chin, and avoid keeping your upper body too upright."
+  ],
+  "augmented_labels": [
+   "Your stance is too straight and lacks stability. You are stretching too far with your punches. Keep your chin down and your body slightly leaned forward.",
+   "Your stance lacks stability and is too linear. You're extending too far with your punches. Keep your chin down, and ensure your upper body isn't too straight.",
+   "Your stance lacks stability because it's too linear, and you're extending too far with your punches. Keep your chin down and avoid keeping your upper body overly upright.",
+   "The stance seems too straight and lacks stability, and there's a tendency to extend punches too far. Be mindful of lifting your chin and try not to keep your upper body too upright.",
+   "Your stance could benefit from being more stable by avoiding linear positioning. There is some overreaching in your punches, and you may want to keep your chin down while ensuring your upper body isn't too upright."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-3_cam3",
+  "take": "4-3",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 3,
+  "num_frames": 464,
+  "standard": "std_4",
+  "labels": [
+   "Your stance is too linear and not stable enough. You're overreaching with your punches. Don't lift your chin, and avoid keeping your upper body too upright."
+  ],
+  "augmented_labels": [
+   "Your stance is too straight and lacks stability. You are stretching too far with your punches. Keep your chin down and your body slightly leaned forward.",
+   "Your stance lacks stability and is too linear. You're extending too far with your punches. Keep your chin down, and ensure your upper body isn't too straight.",
+   "Your stance lacks stability because it's too linear, and you're extending too far with your punches. Keep your chin down and avoid keeping your upper body overly upright.",
+   "The stance seems too straight and lacks stability, and there's a tendency to extend punches too far. Be mindful of lifting your chin and try not to keep your upper body too upright.",
+   "Your stance could benefit from being more stable by avoiding linear positioning. There is some overreaching in your punches, and you may want to keep your chin down while ensuring your upper body isn't too upright."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-3_cam4",
+  "take": "4-3",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 4,
+  "num_frames": 283,
+  "standard": "std_4",
+  "labels": [
+   "Your stance is too linear and not stable enough. You're overreaching with your punches. Don't lift your chin, and avoid keeping your upper body too upright."
+  ],
+  "augmented_labels": [
+   "Your stance is too straight and lacks stability. You are stretching too far with your punches. Keep your chin down and your body slightly leaned forward.",
+   "Your stance lacks stability and is too linear. You're extending too far with your punches. Keep your chin down, and ensure your upper body isn't too straight.",
+   "Your stance lacks stability because it's too linear, and you're extending too far with your punches. Keep your chin down and avoid keeping your upper body overly upright.",
+   "The stance seems too straight and lacks stability, and there's a tendency to extend punches too far. Be mindful of lifting your chin and try not to keep your upper body too upright.",
+   "Your stance could benefit from being more stable by avoiding linear positioning. There is some overreaching in your punches, and you may want to keep your chin down while ensuring your upper body isn't too upright."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-4_cam1",
+  "take": "4-4",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 1,
+  "num_frames": 441,
+  "standard": "std_4",
+  "labels": [
+   "Your lower back is too stiff, and keep your eyes off the floor."
+  ],
+  "augmented_labels": [
+   "Loosen your lower back, and lift your eyes from the floor.",
+   "The lower back is too rigid, and the eyes should not be fixed on the floor.",
+   "Loosen your lower back, and keep your eyes up.",
+   "Your lower back seems a bit stiff, and your eyes should be lifted off the floor.",
+   "Your lower back appears stiff, and your eyes seem focused on the floor."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-4_cam2",
+  "take": "4-4",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 2,
+  "num_frames": 489,
+  "standard": "std_4",
+  "labels": [
+   "Your lower back is too stiff, and keep your eyes off the floor."
+  ],
+  "augmented_labels": [
+   "Loosen your lower back, and lift your eyes from the floor.",
+   "The lower back is too rigid, and the eyes should not be fixed on the floor.",
+   "Loosen your lower back, and keep your eyes up.",
+   "Your lower back seems a bit stiff, and your eyes should be lifted off the floor.",
+   "Your lower back appears stiff, and your eyes seem focused on the floor."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-4_cam3",
+  "take": "4-4",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 3,
+  "num_frames": 341,
+  "standard": "std_4",
+  "labels": [
+   "Your lower back is too stiff, and keep your eyes off the floor."
+  ],
+  "augmented_labels": [
+   "Loosen your lower back, and lift your eyes from the floor.",
+   "The lower back is too rigid, and the eyes should not be fixed on the floor.",
+   "Loosen your lower back, and keep your eyes up.",
+   "Your lower back seems a bit stiff, and your eyes should be lifted off the floor.",
+   "Your lower back appears stiff, and your eyes seem focused on the floor."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-4_cam4",
+  "take": "4-4",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 4,
+  "num_frames": 356,
+  "standard": "std_4",
+  "labels": [
+   "Your lower back is too stiff, and keep your eyes off the floor."
+  ],
+  "augmented_labels": [
+   "Loosen your lower back, and lift your eyes from the floor.",
+   "The lower back is too rigid, and the eyes should not be fixed on the floor.",
+   "Loosen your lower back, and keep your eyes up.",
+   "Your lower back seems a bit stiff, and your eyes should be lifted off the floor.",
+   "Your lower back appears stiff, and your eyes seem focused on the floor."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-5_cam1",
+  "take": "4-5",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 1,
+  "num_frames": 489,
+  "standard": "std_4",
+  "labels": [
+   "Your hips aren't fully extended, your chin isn’t tucked in, your lower back and shoulders are too tense, and your weight is too far back."
+  ],
+  "augmented_labels": [
+   "Your hips are not fully extended, your chin isn't tucked, your lower back and shoulders are too tense, and your weight is shifted too far back.",
+   "The full extension of your hips is lacking, your chin is not tucked in, there's excessive tension in your lower back and shoulders, and your weight is shifted too far back.",
+   "Your hips are not fully extended, your chin isn't tucked, your lower back and shoulders are excessively tense, and your weight leans too far back.",
+   "The hips need more extension, the chin isn't tucked in, the lower back and shoulders are overly tense, and the weight leans too far back.",
+   "The full extension of your hips could be improved, your chin could be tucked in more, your lower back and shoulders appear tense, and your weight seems to be too far back."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-5_cam2",
+  "take": "4-5",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 2,
+  "num_frames": 534,
+  "standard": "std_4",
+  "labels": [
+   "Your hips aren't fully extended, your chin isn’t tucked in, your lower back and shoulders are too tense, and your weight is too far back."
+  ],
+  "augmented_labels": [
+   "Your hips are not fully extended, your chin isn't tucked, your lower back and shoulders are too tense, and your weight is shifted too far back.",
+   "The full extension of your hips is lacking, your chin is not tucked in, there's excessive tension in your lower back and shoulders, and your weight is shifted too far back.",
+   "Your hips are not fully extended, your chin isn't tucked, your lower back and shoulders are excessively tense, and your weight leans too far back.",
+   "The hips need more extension, the chin isn't tucked in, the lower back and shoulders are overly tense, and the weight leans too far back.",
+   "The full extension of your hips could be improved, your chin could be tucked in more, your lower back and shoulders appear tense, and your weight seems to be too far back."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-5_cam3",
+  "take": "4-5",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 3,
+  "num_frames": 464,
+  "standard": "std_4",
+  "labels": [
+   "Your hips aren't fully extended, your chin isn’t tucked in, your lower back and shoulders are too tense, and your weight is too far back."
+  ],
+  "augmented_labels": [
+   "Your hips are not fully extended, your chin isn't tucked, your lower back and shoulders are too tense, and your weight is shifted too far back.",
+   "The full extension of your hips is lacking, your chin is not tucked in, there's excessive tension in your lower back and shoulders, and your weight is shifted too far back.",
+   "Your hips are not fully extended, your chin isn't tucked, your lower back and shoulders are excessively tense, and your weight leans too far back.",
+   "The hips need more extension, the chin isn't tucked in, the lower back and shoulders are overly tense, and the weight leans too far back.",
+   "The full extension of your hips could be improved, your chin could be tucked in more, your lower back and shoulders appear tense, and your weight seems to be too far back."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "4-5_cam4",
+  "take": "4-5",
+  "punch_id": 4,
+  "punch_type": "Rear Hook",
+  "camera_view": 4,
+  "num_frames": 415,
+  "standard": "std_4",
+  "labels": [
+   "Your hips aren't fully extended, your chin isn’t tucked in, your lower back and shoulders are too tense, and your weight is too far back."
+  ],
+  "augmented_labels": [
+   "Your hips are not fully extended, your chin isn't tucked, your lower back and shoulders are too tense, and your weight is shifted too far back.",
+   "The full extension of your hips is lacking, your chin is not tucked in, there's excessive tension in your lower back and shoulders, and your weight is shifted too far back.",
+   "Your hips are not fully extended, your chin isn't tucked, your lower back and shoulders are excessively tense, and your weight leans too far back.",
+   "The hips need more extension, the chin isn't tucked in, the lower back and shoulders are overly tense, and the weight leans too far back.",
+   "The full extension of your hips could be improved, your chin could be tucked in more, your lower back and shoulders appear tense, and your weight seems to be too far back."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-1_cam1",
+  "take": "5-1",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 1,
+  "num_frames": 348,
+  "standard": "std_5",
+  "labels": [
+   "Let your hips lead the rotation of your upper body, and punch upward from below."
+  ],
+  "augmented_labels": [
+   "Your hips should start the rotation of your upper body, and punch upward from below.",
+   "Your hips should initiate the rotation of your upper body as you punch upward from below.",
+   "Rotate your hips first, then deliver the punch with an upward motion.",
+   "The rotation of your upper body should be initiated by your hips, with the punch coming upward from below.",
+   "Your hips should initiate the rotation of your upper body, while the punch travels upward from underneath."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-1_cam2",
+  "take": "5-1",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 2,
+  "num_frames": 217,
+  "standard": "std_5",
+  "labels": [
+   "Let your hips lead the rotation of your upper body, and punch upward from below."
+  ],
+  "augmented_labels": [
+   "Your hips should start the rotation of your upper body, and punch upward from below.",
+   "Your hips should initiate the rotation of your upper body as you punch upward from below.",
+   "Rotate your hips first, then deliver the punch with an upward motion.",
+   "The rotation of your upper body should be initiated by your hips, with the punch coming upward from below.",
+   "Your hips should initiate the rotation of your upper body, while the punch travels upward from underneath."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-1_cam3",
+  "take": "5-1",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 3,
+  "num_frames": 393,
+  "standard": "std_5",
+  "labels": [
+   "Let your hips lead the rotation of your upper body, and punch upward from below."
+  ],
+  "augmented_labels": [
+   "Your hips should start the rotation of your upper body, and punch upward from below.",
+   "Your hips should initiate the rotation of your upper body as you punch upward from below.",
+   "Rotate your hips first, then deliver the punch with an upward motion.",
+   "The rotation of your upper body should be initiated by your hips, with the punch coming upward from below.",
+   "Your hips should initiate the rotation of your upper body, while the punch travels upward from underneath."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-1_cam4",
+  "take": "5-1",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 4,
+  "num_frames": 407,
+  "standard": "std_5",
+  "labels": [
+   "Let your hips lead the rotation of your upper body, and punch upward from below."
+  ],
+  "augmented_labels": [
+   "Your hips should start the rotation of your upper body, and punch upward from below.",
+   "Your hips should initiate the rotation of your upper body as you punch upward from below.",
+   "Rotate your hips first, then deliver the punch with an upward motion.",
+   "The rotation of your upper body should be initiated by your hips, with the punch coming upward from below.",
+   "Your hips should initiate the rotation of your upper body, while the punch travels upward from underneath."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-2_cam1",
+  "take": "5-2",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 1,
+  "num_frames": 483,
+  "standard": "std_5",
+  "labels": [
+   "When preparing for a move, don't let your hands drop. Keep your eyes focused straight ahead."
+  ],
+  "augmented_labels": [
+   "Avoid dropping your hands while preparing for a move and keep your eyes looking straight ahead.",
+   "During preparation for a move, avoid allowing your hands to lower. Maintain your gaze directed forward.",
+   "Keep your eyes straight ahead and avoid dropping your hands when preparing for a move.",
+   "As you prepare for a move, try to avoid letting your hands drop and maintain your focus straight ahead.",
+   "Avoid lowering your hands while getting ready for a move, and maintain your gaze forward."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-2_cam2",
+  "take": "5-2",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 2,
+  "num_frames": 498,
+  "standard": "std_5",
+  "labels": [
+   "When preparing for a move, don't let your hands drop. Keep your eyes focused straight ahead."
+  ],
+  "augmented_labels": [
+   "Avoid dropping your hands while preparing for a move and keep your eyes looking straight ahead.",
+   "During preparation for a move, avoid allowing your hands to lower. Maintain your gaze directed forward.",
+   "Keep your eyes straight ahead and avoid dropping your hands when preparing for a move.",
+   "As you prepare for a move, try to avoid letting your hands drop and maintain your focus straight ahead.",
+   "Avoid lowering your hands while getting ready for a move, and maintain your gaze forward."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-2_cam3",
+  "take": "5-2",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 3,
+  "num_frames": 421,
+  "standard": "std_5",
+  "labels": [
+   "When preparing for a move, don't let your hands drop. Keep your eyes focused straight ahead."
+  ],
+  "augmented_labels": [
+   "Avoid dropping your hands while preparing for a move and keep your eyes looking straight ahead.",
+   "During preparation for a move, avoid allowing your hands to lower. Maintain your gaze directed forward.",
+   "Keep your eyes straight ahead and avoid dropping your hands when preparing for a move.",
+   "As you prepare for a move, try to avoid letting your hands drop and maintain your focus straight ahead.",
+   "Avoid lowering your hands while getting ready for a move, and maintain your gaze forward."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-2_cam4",
+  "take": "5-2",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 4,
+  "num_frames": 452,
+  "standard": "std_5",
+  "labels": [
+   "When preparing for a move, don't let your hands drop. Keep your eyes focused straight ahead."
+  ],
+  "augmented_labels": [
+   "Avoid dropping your hands while preparing for a move and keep your eyes looking straight ahead.",
+   "During preparation for a move, avoid allowing your hands to lower. Maintain your gaze directed forward.",
+   "Keep your eyes straight ahead and avoid dropping your hands when preparing for a move.",
+   "As you prepare for a move, try to avoid letting your hands drop and maintain your focus straight ahead.",
+   "Avoid lowering your hands while getting ready for a move, and maintain your gaze forward."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-3_cam1",
+  "take": "5-3",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 1,
+  "num_frames": 603,
+  "standard": "std_5",
+  "labels": [
+   "Rotate your hips in sync with your upper body, throw your punch simultaneously, keep your lower back relaxed, and look straight ahead."
+  ],
+  "augmented_labels": [
+   "Move your hips together with your upper body, punch at the same time, relax your lower back, and keep your eyes forward.",
+   "Your hips should rotate in coordination with your upper body as you throw the punch, with a relaxed lower back and eyes looking straight ahead.",
+   "Your hips should rotate in alignment with your upper body as you punch, keeping your lower back relaxed and your gaze straight ahead.",
+   "As your upper body rotates, let your hips move in harmony, throw the punch at the same time, keep your lower back relaxed, and maintain your gaze straight ahead.",
+   "Rotate your hips in coordination with your upper body, throw the punch at the same time, maintain a relaxed lower back, and keep your gaze straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-3_cam2",
+  "take": "5-3",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 2,
+  "num_frames": 594,
+  "standard": "std_5",
+  "labels": [
+   "Rotate your hips in sync with your upper body, throw your punch simultaneously, keep your lower back relaxed, and look straight ahead."
+  ],
+  "augmented_labels": [
+   "Move your hips together with your upper body, punch at the same time, relax your lower back, and keep your eyes forward.",
+   "Your hips should rotate in coordination with your upper body as you throw the punch, with a relaxed lower back and eyes looking straight ahead.",
+   "Your hips should rotate in alignment with your upper body as you punch, keeping your lower back relaxed and your gaze straight ahead.",
+   "As your upper body rotates, let your hips move in harmony, throw the punch at the same time, keep your lower back relaxed, and maintain your gaze straight ahead.",
+   "Rotate your hips in coordination with your upper body, throw the punch at the same time, maintain a relaxed lower back, and keep your gaze straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-3_cam3",
+  "take": "5-3",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 3,
+  "num_frames": 564,
+  "standard": "std_5",
+  "labels": [
+   "Rotate your hips in sync with your upper body, throw your punch simultaneously, keep your lower back relaxed, and look straight ahead."
+  ],
+  "augmented_labels": [
+   "Move your hips together with your upper body, punch at the same time, relax your lower back, and keep your eyes forward.",
+   "Your hips should rotate in coordination with your upper body as you throw the punch, with a relaxed lower back and eyes looking straight ahead.",
+   "Your hips should rotate in alignment with your upper body as you punch, keeping your lower back relaxed and your gaze straight ahead.",
+   "As your upper body rotates, let your hips move in harmony, throw the punch at the same time, keep your lower back relaxed, and maintain your gaze straight ahead.",
+   "Rotate your hips in coordination with your upper body, throw the punch at the same time, maintain a relaxed lower back, and keep your gaze straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-3_cam4",
+  "take": "5-3",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 4,
+  "num_frames": 507,
+  "standard": "std_5",
+  "labels": [
+   "Rotate your hips in sync with your upper body, throw your punch simultaneously, keep your lower back relaxed, and look straight ahead."
+  ],
+  "augmented_labels": [
+   "Move your hips together with your upper body, punch at the same time, relax your lower back, and keep your eyes forward.",
+   "Your hips should rotate in coordination with your upper body as you throw the punch, with a relaxed lower back and eyes looking straight ahead.",
+   "Your hips should rotate in alignment with your upper body as you punch, keeping your lower back relaxed and your gaze straight ahead.",
+   "As your upper body rotates, let your hips move in harmony, throw the punch at the same time, keep your lower back relaxed, and maintain your gaze straight ahead.",
+   "Rotate your hips in coordination with your upper body, throw the punch at the same time, maintain a relaxed lower back, and keep your gaze straight ahead."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-4_cam1",
+  "take": "5-4",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 1,
+  "num_frames": 277,
+  "standard": "std_5",
+  "labels": [
+   "Your body is too tense; keep your guard up."
+  ],
+  "augmented_labels": [
+   "You're too stiff; hold your guard properly.",
+   "Your body is too tense; maintain your guard in position.",
+   "Relax your body while maintaining your guard.",
+   "Your body seems tense; maintain your guard.",
+   "Your body seems tense; maintain your guard position."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-4_cam2",
+  "take": "5-4",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 2,
+  "num_frames": 197,
+  "standard": "std_5",
+  "labels": [
+   "Your body is too tense; keep your guard up."
+  ],
+  "augmented_labels": [
+   "You're too stiff; hold your guard properly.",
+   "Your body is too tense; maintain your guard in position.",
+   "Relax your body while maintaining your guard.",
+   "Your body seems tense; maintain your guard.",
+   "Your body seems tense; maintain your guard position."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-4_cam3",
+  "take": "5-4",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 3,
+  "num_frames": 237,
+  "standard": "std_5",
+  "labels": [
+   "Your body is too tense; keep your guard up."
+  ],
+  "augmented_labels": [
+   "You're too stiff; hold your guard properly.",
+   "Your body is too tense; maintain your guard in position.",
+   "Relax your body while maintaining your guard.",
+   "Your body seems tense; maintain your guard.",
+   "Your body seems tense; maintain your guard position."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-4_cam4",
+  "take": "5-4",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 4,
+  "num_frames": 265,
+  "standard": "std_5",
+  "labels": [
+   "Your body is too tense; keep your guard up."
+  ],
+  "augmented_labels": [
+   "You're too stiff; hold your guard properly.",
+   "Your body is too tense; maintain your guard in position.",
+   "Relax your body while maintaining your guard.",
+   "Your body seems tense; maintain your guard.",
+   "Your body seems tense; maintain your guard position."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-5_cam1",
+  "take": "5-5",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 1,
+  "num_frames": 234,
+  "standard": "std_5",
+  "labels": [
+   "The hip rotation isn't fully completed, and make sure not to overextend your punches."
+  ],
+  "augmented_labels": [
+   "The hip rotation isn't finished, and don't stretch your punches too far.",
+   "The hip rotation is not fully completed; be careful not to overextend your punches.",
+   "The hip rotation is incomplete, so avoid overextending your punches.",
+   "It seems the hip rotation could use some finishing touches, and it's important to avoid overextending your punches.",
+   "The hip rotation isn't fully completed, and be careful not to overextend your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-5_cam2",
+  "take": "5-5",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 2,
+  "num_frames": 220,
+  "standard": "std_5",
+  "labels": [
+   "The hip rotation isn't fully completed, and make sure not to overextend your punches."
+  ],
+  "augmented_labels": [
+   "The hip rotation isn't finished, and don't stretch your punches too far.",
+   "The hip rotation is not fully completed; be careful not to overextend your punches.",
+   "The hip rotation is incomplete, so avoid overextending your punches.",
+   "It seems the hip rotation could use some finishing touches, and it's important to avoid overextending your punches.",
+   "The hip rotation isn't fully completed, and be careful not to overextend your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-5_cam3",
+  "take": "5-5",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 3,
+  "num_frames": 145,
+  "standard": "std_5",
+  "labels": [
+   "The hip rotation isn't fully completed, and make sure not to overextend your punches."
+  ],
+  "augmented_labels": [
+   "The hip rotation isn't finished, and don't stretch your punches too far.",
+   "The hip rotation is not fully completed; be careful not to overextend your punches.",
+   "The hip rotation is incomplete, so avoid overextending your punches.",
+   "It seems the hip rotation could use some finishing touches, and it's important to avoid overextending your punches.",
+   "The hip rotation isn't fully completed, and be careful not to overextend your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "5-5_cam4",
+  "take": "5-5",
+  "punch_id": 5,
+  "punch_type": "Lead Uppercut",
+  "camera_view": 4,
+  "num_frames": 266,
+  "standard": "std_5",
+  "labels": [
+   "The hip rotation isn't fully completed, and make sure not to overextend your punches."
+  ],
+  "augmented_labels": [
+   "The hip rotation isn't finished, and don't stretch your punches too far.",
+   "The hip rotation is not fully completed; be careful not to overextend your punches.",
+   "The hip rotation is incomplete, so avoid overextending your punches.",
+   "It seems the hip rotation could use some finishing touches, and it's important to avoid overextending your punches.",
+   "The hip rotation isn't fully completed, and be careful not to overextend your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-1_cam1",
+  "take": "6-1",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 1,
+  "num_frames": 238,
+  "standard": "std_6",
+  "labels": [
+   "Your hips aren't driving forward; you're just using your arms for power. Keep your eyes off the floor."
+  ],
+  "augmented_labels": [
+   "Your hips aren't moving forward; you're only using your arms for power. Don't look at the floor.",
+   "Your hips are not driving forward, and you're relying solely on your arms for power. Avoid looking at the floor.",
+   "Your hips need to drive forward; using only your arms. Avoid looking at the floor.",
+   "It seems you're relying on your arms for power instead of engaging your hips to drive forward. Your gaze should not be directed at the floor.",
+   "You're relying too much on your arms for power and not driving your hips forward. Your eyes are also directed towards the floor."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-1_cam2",
+  "take": "6-1",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 2,
+  "num_frames": 284,
+  "standard": "std_6",
+  "labels": [
+   "Your hips aren't driving forward; you're just using your arms for power. Keep your eyes off the floor."
+  ],
+  "augmented_labels": [
+   "Your hips aren't moving forward; you're only using your arms for power. Don't look at the floor.",
+   "Your hips are not driving forward, and you're relying solely on your arms for power. Avoid looking at the floor.",
+   "Your hips need to drive forward; using only your arms. Avoid looking at the floor.",
+   "It seems you're relying on your arms for power instead of engaging your hips to drive forward. Your gaze should not be directed at the floor.",
+   "You're relying too much on your arms for power and not driving your hips forward. Your eyes are also directed towards the floor."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-1_cam3",
+  "take": "6-1",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 3,
+  "num_frames": 190,
+  "standard": "std_6",
+  "labels": [
+   "Your hips aren't driving forward; you're just using your arms for power. Keep your eyes off the floor."
+  ],
+  "augmented_labels": [
+   "Your hips aren't moving forward; you're only using your arms for power. Don't look at the floor.",
+   "Your hips are not driving forward, and you're relying solely on your arms for power. Avoid looking at the floor.",
+   "Your hips need to drive forward; using only your arms. Avoid looking at the floor.",
+   "It seems you're relying on your arms for power instead of engaging your hips to drive forward. Your gaze should not be directed at the floor.",
+   "You're relying too much on your arms for power and not driving your hips forward. Your eyes are also directed towards the floor."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-1_cam4",
+  "take": "6-1",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 4,
+  "num_frames": 224,
+  "standard": "std_6",
+  "labels": [
+   "Your hips aren't driving forward; you're just using your arms for power. Keep your eyes off the floor."
+  ],
+  "augmented_labels": [
+   "Your hips aren't moving forward; you're only using your arms for power. Don't look at the floor.",
+   "Your hips are not driving forward, and you're relying solely on your arms for power. Avoid looking at the floor.",
+   "Your hips need to drive forward; using only your arms. Avoid looking at the floor.",
+   "It seems you're relying on your arms for power instead of engaging your hips to drive forward. Your gaze should not be directed at the floor.",
+   "You're relying too much on your arms for power and not driving your hips forward. Your eyes are also directed towards the floor."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-2_cam1",
+  "take": "6-2",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 1,
+  "num_frames": 197,
+  "standard": "std_6",
+  "labels": [
+   "Keep your lower body rotation smooth, and don’t lift your chin."
+  ],
+  "augmented_labels": [
+   "Make your lower body movements fluid, and avoid raising your chin.",
+   "Maintain smooth rotation in your lower body, and refrain from lifting your chin.",
+   "Rotate your lower body smoothly and avoid lifting your chin.",
+   "It's important for your lower body rotation to stay smooth, and avoid lifting your chin.",
+   "Maintain a fluid rotation in your lower body, and keep your chin down."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-2_cam2",
+  "take": "6-2",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 2,
+  "num_frames": 267,
+  "standard": "std_6",
+  "labels": [
+   "Keep your lower body rotation smooth, and don’t lift your chin."
+  ],
+  "augmented_labels": [
+   "Make your lower body movements fluid, and avoid raising your chin.",
+   "Maintain smooth rotation in your lower body, and refrain from lifting your chin.",
+   "Rotate your lower body smoothly and avoid lifting your chin.",
+   "It's important for your lower body rotation to stay smooth, and avoid lifting your chin.",
+   "Maintain a fluid rotation in your lower body, and keep your chin down."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-2_cam3",
+  "take": "6-2",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 3,
+  "num_frames": 220,
+  "standard": "std_6",
+  "labels": [
+   "Keep your lower body rotation smooth, and don’t lift your chin."
+  ],
+  "augmented_labels": [
+   "Make your lower body movements fluid, and avoid raising your chin.",
+   "Maintain smooth rotation in your lower body, and refrain from lifting your chin.",
+   "Rotate your lower body smoothly and avoid lifting your chin.",
+   "It's important for your lower body rotation to stay smooth, and avoid lifting your chin.",
+   "Maintain a fluid rotation in your lower body, and keep your chin down."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-2_cam4",
+  "take": "6-2",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 4,
+  "num_frames": 218,
+  "standard": "std_6",
+  "labels": [
+   "Keep your lower body rotation smooth, and don’t lift your chin."
+  ],
+  "augmented_labels": [
+   "Make your lower body movements fluid, and avoid raising your chin.",
+   "Maintain smooth rotation in your lower body, and refrain from lifting your chin.",
+   "Rotate your lower body smoothly and avoid lifting your chin.",
+   "It's important for your lower body rotation to stay smooth, and avoid lifting your chin.",
+   "Maintain a fluid rotation in your lower body, and keep your chin down."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-3_cam1",
+  "take": "6-3",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 1,
+  "num_frames": 184,
+  "standard": "std_6",
+  "labels": [
+   "Keep your chin down."
+  ],
+  "augmented_labels": [
+   "Hold your chin low.",
+   "Position your chin downward.",
+   "Ensure your chin is lowered.",
+   "It's helpful to have your chin down.",
+   "Make sure your chin stays lowered."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-3_cam2",
+  "take": "6-3",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 2,
+  "num_frames": 184,
+  "standard": "std_6",
+  "labels": [
+   "Keep your chin down."
+  ],
+  "augmented_labels": [
+   "Hold your chin low.",
+   "Position your chin downward.",
+   "Ensure your chin is lowered.",
+   "It's helpful to have your chin down.",
+   "Make sure your chin stays lowered."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-3_cam3",
+  "take": "6-3",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 3,
+  "num_frames": 184,
+  "standard": "std_6",
+  "labels": [
+   "Keep your chin down."
+  ],
+  "augmented_labels": [
+   "Hold your chin low.",
+   "Position your chin downward.",
+   "Ensure your chin is lowered.",
+   "It's helpful to have your chin down.",
+   "Make sure your chin stays lowered."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-3_cam4",
+  "take": "6-3",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 4,
+  "num_frames": 185,
+  "standard": "std_6",
+  "labels": [
+   "Keep your chin down."
+  ],
+  "augmented_labels": [
+   "Hold your chin low.",
+   "Position your chin downward.",
+   "Ensure your chin is lowered.",
+   "It's helpful to have your chin down.",
+   "Make sure your chin stays lowered."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-4_cam1",
+  "take": "6-4",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 1,
+  "num_frames": 161,
+  "standard": "std_6",
+  "labels": [
+   "Your left shoulder is a bit stiff, relax it a little."
+  ],
+  "augmented_labels": [
+   "Your left shoulder seems tense, so loosen it up a bit.",
+   "The left shoulder seems tense, try to relax it slightly.",
+   "Relax your left shoulder a bit, it's slightly stiff.",
+   "It seems your left shoulder is a bit stiff; try relaxing it slightly.",
+   "Your left shoulder seems tense, try to ease it slightly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-4_cam2",
+  "take": "6-4",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 2,
+  "num_frames": 161,
+  "standard": "std_6",
+  "labels": [
+   "Your left shoulder is a bit stiff, relax it a little."
+  ],
+  "augmented_labels": [
+   "Your left shoulder seems tense, so loosen it up a bit.",
+   "The left shoulder seems tense, try to relax it slightly.",
+   "Relax your left shoulder a bit, it's slightly stiff.",
+   "It seems your left shoulder is a bit stiff; try relaxing it slightly.",
+   "Your left shoulder seems tense, try to ease it slightly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-4_cam3",
+  "take": "6-4",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 3,
+  "num_frames": 160,
+  "standard": "std_6",
+  "labels": [
+   "Your left shoulder is a bit stiff, relax it a little."
+  ],
+  "augmented_labels": [
+   "Your left shoulder seems tense, so loosen it up a bit.",
+   "The left shoulder seems tense, try to relax it slightly.",
+   "Relax your left shoulder a bit, it's slightly stiff.",
+   "It seems your left shoulder is a bit stiff; try relaxing it slightly.",
+   "Your left shoulder seems tense, try to ease it slightly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-4_cam4",
+  "take": "6-4",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 4,
+  "num_frames": 160,
+  "standard": "std_6",
+  "labels": [
+   "Your left shoulder is a bit stiff, relax it a little."
+  ],
+  "augmented_labels": [
+   "Your left shoulder seems tense, so loosen it up a bit.",
+   "The left shoulder seems tense, try to relax it slightly.",
+   "Relax your left shoulder a bit, it's slightly stiff.",
+   "It seems your left shoulder is a bit stiff; try relaxing it slightly.",
+   "Your left shoulder seems tense, try to ease it slightly."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-5_cam1",
+  "take": "6-5",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 1,
+  "num_frames": 159,
+  "standard": "std_6",
+  "labels": [
+   "Keep your body upright, and don't overextend your punches."
+  ],
+  "augmented_labels": [
+   "Stay upright, and avoid reaching too far with your punches.",
+   "Maintain an upright posture, and avoid overextending your punches.",
+   "Maintain an upright posture, avoiding overextension of your punches.",
+   "Maintain an upright posture and be mindful not to overextend your punches.",
+   "Maintain an upright posture, making sure not to overextend your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-5_cam2",
+  "take": "6-5",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 2,
+  "num_frames": 159,
+  "standard": "std_6",
+  "labels": [
+   "Keep your body upright, and don't overextend your punches."
+  ],
+  "augmented_labels": [
+   "Stay upright, and avoid reaching too far with your punches.",
+   "Maintain an upright posture, and avoid overextending your punches.",
+   "Maintain an upright posture, avoiding overextension of your punches.",
+   "Maintain an upright posture and be mindful not to overextend your punches.",
+   "Maintain an upright posture, making sure not to overextend your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-5_cam3",
+  "take": "6-5",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 3,
+  "num_frames": 158,
+  "standard": "std_6",
+  "labels": [
+   "Keep your body upright, and don't overextend your punches."
+  ],
+  "augmented_labels": [
+   "Stay upright, and avoid reaching too far with your punches.",
+   "Maintain an upright posture, and avoid overextending your punches.",
+   "Maintain an upright posture, avoiding overextension of your punches.",
+   "Maintain an upright posture and be mindful not to overextend your punches.",
+   "Maintain an upright posture, making sure not to overextend your punches."
+  ],
+  "note": ""
+ },
+ {
+  "clip": "6-5_cam4",
+  "take": "6-5",
+  "punch_id": 6,
+  "punch_type": "Rear Uppercut",
+  "camera_view": 4,
+  "num_frames": 159,
+  "standard": "std_6",
+  "labels": [
+   "Keep your body upright, and don't overextend your punches."
+  ],
+  "augmented_labels": [
+   "Stay upright, and avoid reaching too far with your punches.",
+   "Maintain an upright posture, and avoid overextending your punches.",
+   "Maintain an upright posture, avoiding overextension of your punches.",
+   "Maintain an upright posture and be mindful not to overextend your punches.",
+   "Maintain an upright posture, making sure not to overextend your punches."
+  ],
+  "note": ""
+ }
+]
